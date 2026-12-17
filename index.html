@@ -4,13 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Scooter Rental Nakula Legian — 24/7 Bike Rental in Legian, Bali</title>
-  <meta name="description" content="Trusted family-run scooter rental in Legian, Kuta, Bali. Daily &amp; long-term special rates, clean Honda scooters, free hotel &amp; airport delivery, open 24 hours. Rated 4.7/5 on Google." />
+  <meta name="description" content="Trusted family-run scooter rental in Legian, Kuta, Bali. Daily &amp; long-term special rates on Honda Beat, Scoopy, Vario, PCX, Yamaha NMAX, Lexi, Fino &amp; Mio. Free hotel &amp; airport delivery, open 24 hours. Rated 4.7/5 on Google." />
   <meta name="theme-color" content="#0B4F3F" />
 
   <!-- Open Graph / Social Preview -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Scooter Rental Nakula Legian — 24/7 Bike Rental in Bali" />
   <meta property="og:description" content="Daily rent &amp; special long-term rates in Legian, Bali. Free hotel &amp; airport delivery. Rated 4.7/5 from 158 Google reviews. Book directly on WhatsApp." />
+  <meta property="og:image" content="images/real-villa-delivery.jpg" />
   <meta property="og:locale" content="en_US" />
 
   <!-- Google Fonts: Plus Jakarta Sans & Inter -->
@@ -27,6 +28,7 @@
     "description": "Daily rent, special rate for long term! Provide delivery and hotel/airport service free. Family-run scooter rental in Legian, Kuta, Bali open 24 hours.",
     "telephone": "+62-812-3657-650",
     "priceRange": "$$",
+    "image": "https://devala008.github.io/scooter-rental-nakula-legian/images/real-villa-delivery.jpg",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Jl. Sri Rejeki, Legian",
@@ -85,7 +87,7 @@
       --radius-pill: 999px;
       --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
       --font-body: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-      --container: 1160px;
+      --container: 1180px;
       --nav-height: 74px;
       --transition: 200ms cubic-bezier(0.22, 1, 0.36, 1);
     }
@@ -111,6 +113,10 @@
       -webkit-font-smoothing: antialiased;
     }
 
+    body.modal-open {
+      overflow: hidden;
+    }
+
     h1, h2, h3, h4 {
       margin: 0;
       font-family: var(--font-display);
@@ -126,6 +132,11 @@
     a {
       color: inherit;
       text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
     }
 
     button {
@@ -151,6 +162,18 @@
       }
     }
 
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
     /* Skip Link */
     .skip-link {
       position: absolute;
@@ -174,7 +197,7 @@
       top: 0;
       z-index: 100;
       height: var(--nav-height);
-      background: rgba(250, 248, 244, 0.9);
+      background: rgba(250, 248, 244, 0.92);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border);
@@ -185,7 +208,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
+      gap: 14px;
     }
 
     .brand {
@@ -262,7 +285,7 @@
     .nav-links {
       display: none;
       align-items: center;
-      gap: 28px;
+      gap: 26px;
     }
 
     .nav-links a {
@@ -281,6 +304,7 @@
       display: flex;
       align-items: center;
       gap: 10px;
+      flex-shrink: 0;
     }
 
     .lang-toggle {
@@ -326,7 +350,10 @@
       color: var(--text);
     }
 
-    @media (min-width: 920px) {
+    @media (min-width: 960px) {
+      .brand {
+        flex: 0 1 auto;
+      }
       .nav-links {
         display: flex;
       }
@@ -407,7 +434,7 @@
     }
 
     .btn-sm {
-      min-height: 40px;
+      min-height: 42px;
       padding: 8px 16px;
       font-size: 13.5px;
     }
@@ -466,7 +493,7 @@
     /* ================= HERO ================= */
     .hero {
       position: relative;
-      padding: 40px 0 64px;
+      padding: 36px 0 60px;
       background:
         radial-gradient(circle at 86% 12%, rgba(11, 79, 63, 0.08), transparent 42%),
         radial-gradient(circle at 12% 78%, rgba(200, 82, 36, 0.07), transparent 44%),
@@ -475,14 +502,14 @@
 
     @media (min-width: 960px) {
       .hero {
-        padding: 64px 0 88px;
+        padding: 58px 0 82px;
       }
     }
 
     .hero-grid {
       display: grid;
       grid-template-columns: minmax(0, 1fr);
-      gap: 36px;
+      gap: 34px;
       align-items: center;
     }
 
@@ -492,8 +519,8 @@
 
     @media (min-width: 960px) {
       .hero-grid {
-        grid-template-columns: 1.12fr 0.88fr;
-        gap: 48px;
+        grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+        gap: 44px;
       }
     }
 
@@ -502,7 +529,7 @@
       flex-wrap: wrap;
       align-items: center;
       gap: 10px;
-      margin-bottom: 20px;
+      margin-bottom: 18px;
     }
 
     .pill {
@@ -543,38 +570,95 @@
     }
 
     .hero-title {
-      font-size: clamp(2.1rem, 4.4vw, 3.35rem);
+      font-size: clamp(2.05rem, 4.3vw, 3.25rem);
       font-weight: 800;
       letter-spacing: -0.03em;
       line-height: 1.09;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
 
     .hero-title .highlight {
       color: var(--primary);
-      position: relative;
       display: inline-block;
     }
 
     .hero-subtitle {
-      font-size: clamp(1rem, 1.5vw, 1.125rem);
+      font-size: clamp(0.98rem, 1.5vw, 1.1rem);
       color: var(--text-muted);
       max-width: 56ch;
-      margin-bottom: 28px;
+      margin-bottom: 24px;
     }
 
     .hero-cta-group {
       display: flex;
       flex-wrap: wrap;
       gap: 12px;
-      margin-bottom: 32px;
+      margin-bottom: 26px;
+    }
+
+    /* Hero Real Fleet Mini Strip */
+    .hero-photo-strip {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 24px;
+      transition: border-color var(--transition), transform var(--transition);
+    }
+
+    .hero-photo-strip:hover {
+      border-color: var(--primary);
+      transform: translateY(-1px);
+    }
+
+    .thumb-stack {
+      display: flex;
+      align-items: center;
+    }
+
+    .thumb-stack img {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      object-fit: cover;
+      border: 2px solid var(--surface);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .thumb-stack img + img {
+      margin-left: -10px;
+    }
+
+    .strip-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+      font-size: 13px;
+      line-height: 1.3;
+    }
+
+    .strip-meta strong {
+      color: var(--text);
+      font-family: var(--font-display);
+      font-size: 13.5px;
+    }
+
+    .strip-meta span {
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 12.5px;
     }
 
     .hero-stats {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 12px;
-      padding-top: 24px;
+      padding-top: 22px;
       border-top: 1px solid var(--border);
     }
 
@@ -587,13 +671,13 @@
     .stat-value {
       font-family: var(--font-display);
       font-weight: 800;
-      font-size: clamp(1.15rem, 2.2vw, 1.45rem);
+      font-size: clamp(1.1rem, 2.2vw, 1.4rem);
       color: var(--primary);
       line-height: 1.2;
     }
 
     .stat-label {
-      font-size: 13px;
+      font-size: 12.5px;
       color: var(--text-muted);
       line-height: 1.35;
     }
@@ -603,14 +687,14 @@
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius-lg);
-      padding: 26px;
+      padding: 24px;
       box-shadow: var(--shadow-lg);
       position: relative;
     }
 
     @media (min-width: 640px) {
       .booking-card {
-        padding: 30px;
+        padding: 28px;
       }
     }
 
@@ -619,11 +703,11 @@
       align-items: flex-start;
       justify-content: space-between;
       gap: 12px;
-      margin-bottom: 20px;
+      margin-bottom: 18px;
     }
 
     .booking-card-title {
-      font-size: 20px;
+      font-size: 19.5px;
       font-weight: 800;
       margin-bottom: 4px;
     }
@@ -645,7 +729,7 @@
     }
 
     .form-group {
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
 
     .form-label {
@@ -658,7 +742,7 @@
 
     .chip-grid {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 8px;
     }
 
@@ -667,8 +751,8 @@
       background: var(--bg);
       color: var(--text);
       border-radius: var(--radius-sm);
-      padding: 10px 12px;
-      font-size: 13.5px;
+      padding: 9px 11px;
+      font-size: 13px;
       font-weight: 600;
       text-align: left;
       min-height: 44px;
@@ -677,6 +761,13 @@
       justify-content: space-between;
       gap: 6px;
       transition: border-color var(--transition), background var(--transition), color var(--transition);
+    }
+
+    .chip-option span:first-child {
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
     }
 
     .chip-option:hover {
@@ -708,7 +799,7 @@
     .select-input, .text-input {
       width: 100%;
       min-height: 46px;
-      padding: 11px 14px;
+      padding: 10px 14px;
       border-radius: var(--radius-sm);
       border: 1.5px solid var(--border);
       background: var(--bg);
@@ -752,8 +843,8 @@
     }
 
     .location-mini {
-      margin-top: 16px;
-      padding: 12px 14px;
+      margin-top: 14px;
+      padding: 11px 13px;
       border-radius: var(--radius-sm);
       background: var(--bg);
       border: 1px solid var(--border);
@@ -821,7 +912,7 @@
 
     .section-head {
       max-width: 680px;
-      margin-bottom: 36px;
+      margin-bottom: 32px;
     }
 
     .section-head-split {
@@ -830,7 +921,7 @@
       align-items: flex-end;
       justify-content: space-between;
       gap: 20px;
-      margin-bottom: 36px;
+      margin-bottom: 28px;
     }
 
     .eyebrow {
@@ -857,22 +948,22 @@
       color: var(--text-muted);
     }
 
-    /* ================= HIGHLIGHTS GRID ================= */
+    /* ================= HIGHLIGHTS + EDITORIAL PHOTO PAIR ================= */
     .features-grid {
       display: grid;
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
       gap: 18px;
     }
 
     @media (min-width: 640px) {
       .features-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
       }
     }
 
     @media (min-width: 1024px) {
       .features-grid {
-        grid-template-columns: repeat(4, 1fr);
+        grid-template-columns: repeat(4, minmax(0, 1fr));
       }
     }
 
@@ -919,22 +1010,192 @@
       line-height: 1.58;
     }
 
-    /* ================= FLEET CARDS ================= */
+    /* Story Photo Pair inside About */
+    .story-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 18px;
+      margin-top: 28px;
+    }
+
+    @media (min-width: 768px) {
+      .story-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    .story-photo-card {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #13211C;
+      aspect-ratio: 16 / 10;
+      padding: 0;
+      width: 100%;
+      text-align: left;
+      box-shadow: var(--shadow-md);
+      display: block;
+    }
+
+    .story-photo-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 360ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .story-photo-card:hover img {
+      transform: scale(1.03);
+    }
+
+    .story-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(19, 33, 28, 0.08) 0%, rgba(19, 33, 28, 0.22) 45%, rgba(19, 33, 28, 0.82) 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 18px 20px;
+    }
+
+    .story-top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .photo-pill-dark {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(11, 79, 63, 0.88);
+      backdrop-filter: blur(8px);
+      color: #FFFFFF;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: var(--radius-pill);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+    }
+
+    .zoom-badge {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: rgba(19, 33, 28, 0.68);
+      backdrop-filter: blur(6px);
+      color: #FFFFFF;
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      flex-shrink: 0;
+      transition: background var(--transition), transform var(--transition);
+    }
+
+    .story-photo-card:hover .zoom-badge,
+    .fleet-photo-btn:hover .zoom-badge,
+    .proof-card:hover .zoom-badge {
+      background: var(--primary);
+      transform: scale(1.06);
+    }
+
+    .story-caption strong {
+      display: block;
+      color: #FFFFFF;
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+
+    .story-caption span {
+      display: block;
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 13.5px;
+      line-height: 1.45;
+    }
+
+    /* ================= FLEET FILTER & GALLERY ================= */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .filter-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-btn {
+      min-height: 44px;
+      padding: 9px 16px;
+      border-radius: var(--radius-pill);
+      border: 1.5px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text);
+      font-family: var(--font-display);
+      font-size: 13.5px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      transition: background var(--transition), border-color var(--transition), color var(--transition);
+      white-space: nowrap;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .filter-btn.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #FFFFFF;
+      box-shadow: 0 6px 16px rgba(11, 79, 63, 0.22);
+    }
+
+    .filter-count {
+      font-size: 12px;
+      padding: 2px 7px;
+      border-radius: var(--radius-pill);
+      background: var(--bg-alt);
+      color: var(--text-muted);
+    }
+
+    .filter-btn.active .filter-count {
+      background: rgba(255, 255, 255, 0.2);
+      color: #FFFFFF;
+    }
+
+    .filter-status {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
     .fleet-grid {
       display: grid;
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
       gap: 20px;
     }
 
     @media (min-width: 640px) {
       .fleet-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
       }
     }
 
     @media (min-width: 1024px) {
       .fleet-grid {
-        grid-template-columns: repeat(4, 1fr);
+        grid-template-columns: repeat(3, minmax(0, 1fr));
       }
     }
 
@@ -946,49 +1207,92 @@
       display: flex;
       flex-direction: column;
       box-shadow: var(--shadow-sm);
-      transition: transform var(--transition), box-shadow var(--transition);
+      transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+    }
+
+    .fleet-card.hidden {
+      display: none;
     }
 
     .fleet-card:hover {
       transform: translateY(-3px);
       box-shadow: var(--shadow-md);
+      border-color: var(--border-strong);
     }
 
-    .fleet-visual {
+    .fleet-photo-btn {
       position: relative;
-      height: 152px;
-      padding: 18px;
-      background: linear-gradient(145deg, #E8F3EE 0%, #F7F4EC 100%);
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      padding: 0;
+      border: 0;
+      background: #E8EFEA;
+      overflow: hidden;
       border-bottom: 1px solid var(--border);
+    }
+
+    .fleet-photo-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      transition: transform 360ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .fleet-photo-btn.pos-low img {
+      object-position: center 62%;
+    }
+
+    .fleet-photo-btn:hover img {
+      transform: scale(1.04);
+    }
+
+    .fleet-photo-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(19, 33, 28, 0.25) 0%, transparent 40%, rgba(19, 33, 28, 0.25) 100%);
+      pointer-events: none;
     }
 
     .fleet-badge {
       position: absolute;
       top: 12px;
       left: 12px;
-      background: var(--surface);
+      background: rgba(255, 255, 255, 0.94);
       color: var(--primary);
-      border: 1px solid var(--border);
+      border: 1px solid rgba(11, 79, 63, 0.14);
       font-size: 11.5px;
       font-weight: 700;
-      padding: 4px 10px;
+      padding: 5px 10px;
       border-radius: var(--radius-pill);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .fleet-badge.real-badge {
+      background: var(--primary);
+      color: #FFFFFF;
+      border-color: rgba(255, 255, 255, 0.2);
     }
 
     .fleet-cc {
       position: absolute;
       top: 12px;
       right: 12px;
-      background: var(--primary);
+      background: rgba(19, 33, 28, 0.78);
+      backdrop-filter: blur(6px);
       color: #FFFFFF;
       font-family: var(--font-display);
       font-size: 11.5px;
       font-weight: 700;
-      padding: 4px 10px;
+      padding: 5px 10px;
       border-radius: var(--radius-pill);
+    }
+
+    .fleet-zoom-corner {
+      position: absolute;
+      right: 12px;
+      bottom: 12px;
     }
 
     .fleet-body {
@@ -998,10 +1302,24 @@
       flex: 1;
     }
 
-    .fleet-name {
-      font-size: 18.5px;
-      font-weight: 800;
+    .fleet-header-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
       margin-bottom: 6px;
+    }
+
+    .fleet-name {
+      font-size: 18px;
+      font-weight: 800;
+    }
+
+    .fleet-color {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      white-space: nowrap;
     }
 
     .fleet-desc {
@@ -1009,13 +1327,14 @@
       color: var(--text-muted);
       margin-bottom: 14px;
       flex: 1;
+      line-height: 1.55;
     }
 
     .fleet-tags {
       display: flex;
       flex-wrap: wrap;
       gap: 6px;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
 
     .mini-tag {
@@ -1030,20 +1349,20 @@
 
     /* ================= EXTRA SERVICES BENTO ================= */
     .services-strip {
-      margin-top: 28px;
+      margin-top: 32px;
       background: var(--primary);
       color: #FFFFFF;
       border-radius: var(--radius-lg);
       padding: 26px;
       display: grid;
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
       gap: 20px;
     }
 
     @media (min-width: 768px) {
       .services-strip {
         padding: 32px 36px;
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: 28px;
       }
     }
@@ -1073,7 +1392,7 @@
     }
 
     .service-pill-item p {
-      color: rgba(255, 255, 255, 0.84);
+      color: rgba(255, 255, 255, 0.86);
       font-size: 13.5px;
       line-height: 1.5;
     }
@@ -1081,13 +1400,13 @@
     /* ================= 3-STEP FUNNEL ================= */
     .steps-grid {
       display: grid;
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
       gap: 18px;
     }
 
     @media (min-width: 768px) {
       .steps-grid {
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: 24px;
       }
     }
@@ -1097,7 +1416,6 @@
       border: 1px solid var(--border);
       border-radius: var(--radius-md);
       padding: 26px;
-      position: relative;
     }
 
     .step-num {
@@ -1126,7 +1444,115 @@
       color: var(--text-muted);
     }
 
-    /* ================= REVIEWS ================= */
+    /* ================= REAL PROOF GALLERY + REVIEWS ================= */
+    .proof-heading {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .proof-heading h3 {
+      font-size: 18px;
+      font-weight: 800;
+    }
+
+    .proof-hint {
+      font-size: 13px;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .proof-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-bottom: 32px;
+    }
+
+    @media (min-width: 900px) {
+      .proof-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 18px;
+      }
+    }
+
+    .proof-card {
+      position: relative;
+      padding: 0;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      background: #13211C;
+      aspect-ratio: 4 / 5;
+      width: 100%;
+      text-align: left;
+      box-shadow: var(--shadow-sm);
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+
+    .proof-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .proof-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 360ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .proof-card:hover img {
+      transform: scale(1.04);
+    }
+
+    .proof-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(19, 33, 28, 0.1) 0%, rgba(19, 33, 28, 0.12) 48%, rgba(19, 33, 28, 0.88) 100%);
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .proof-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .proof-tag {
+      background: rgba(11, 79, 63, 0.88);
+      color: #FFFFFF;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 9px;
+      border-radius: var(--radius-pill);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+    }
+
+    .proof-caption strong {
+      display: block;
+      color: #FFFFFF;
+      font-family: var(--font-display);
+      font-size: 14px;
+      font-weight: 800;
+      line-height: 1.25;
+      margin-bottom: 2px;
+    }
+
+    .proof-caption span {
+      display: block;
+      color: rgba(255, 255, 255, 0.86);
+      font-size: 12px;
+      line-height: 1.35;
+    }
+
     .rating-summary {
       display: inline-flex;
       align-items: center;
@@ -1177,13 +1603,13 @@
 
     .reviews-grid {
       display: grid;
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
       gap: 18px;
     }
 
     @media (min-width: 820px) {
       .reviews-grid {
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: repeat(3, minmax(0, 1fr));
       }
     }
 
@@ -1394,7 +1820,7 @@
       background: linear-gradient(135deg, #0B4F3F 0%, #0F6A54 100%);
       color: #FFFFFF;
       border-radius: var(--radius-lg);
-      padding: 40px 26px;
+      padding: 40px 24px;
       text-align: center;
       box-shadow: var(--shadow-lg);
     }
@@ -1437,7 +1863,7 @@
 
     @media (min-width: 768px) {
       footer {
-        padding: 40px 0;
+        padding: 40px 0 92px;
       }
     }
 
@@ -1496,6 +1922,124 @@
       box-shadow: 0 16px 32px rgba(21, 128, 61, 0.42);
     }
 
+    /* ================= ACCESSIBLE PHOTO LIGHTBOX ================= */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background: rgba(11, 21, 18, 0.88);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .lightbox.open {
+      display: flex;
+    }
+
+    .lightbox-panel {
+      width: 100%;
+      max-width: 920px;
+      max-height: 92vh;
+      background: var(--surface);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 28px 64px rgba(0, 0, 0, 0.45);
+    }
+
+    .lightbox-stage {
+      position: relative;
+      background: #0F1A17;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 260px;
+      max-height: 64vh;
+      overflow: hidden;
+    }
+
+    .lightbox-stage img {
+      max-width: 100%;
+      max-height: 64vh;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+    }
+
+    .lb-icon-btn {
+      position: absolute;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: rgba(19, 33, 28, 0.72);
+      color: #FFFFFF;
+      display: grid;
+      place-items: center;
+      transition: background var(--transition), transform var(--transition);
+    }
+
+    .lb-icon-btn:hover {
+      background: var(--primary);
+    }
+
+    .lb-close {
+      top: 14px;
+      right: 14px;
+    }
+
+    .lb-prev {
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    .lb-next {
+      right: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    .lb-counter {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      background: rgba(19, 33, 28, 0.74);
+      color: #FFFFFF;
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: var(--radius-pill);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .lightbox-footer {
+      padding: 18px 22px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+    }
+
+    .lb-meta h3 {
+      font-size: 17.5px;
+      font-weight: 800;
+      margin-bottom: 3px;
+    }
+
+    .lb-meta p {
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
       *, *::before, *::after {
@@ -1529,8 +2073,8 @@
 
       <nav class="nav-links" aria-label="Primary Navigation">
         <a href="#about" data-i18n="navAbout">Why Us</a>
-        <a href="#fleet" data-i18n="navFleet">Scooters</a>
-        <a href="#reviews" data-i18n="navReviews">Reviews</a>
+        <a href="#fleet" data-i18n="navFleet">Our Scooters</a>
+        <a href="#reviews" data-i18n="navReviews">Real Proof &amp; Reviews</a>
         <a href="#location" data-i18n="navLocation">Location</a>
       </nav>
 
@@ -1568,8 +2112,8 @@
   <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
     <nav aria-label="Mobile Navigation">
       <a href="#about" class="drawer-link" data-i18n="navAbout">Why Us</a>
-      <a href="#fleet" class="drawer-link" data-i18n="navFleet">Scooters</a>
-      <a href="#reviews" class="drawer-link" data-i18n="navReviews">Reviews</a>
+      <a href="#fleet" class="drawer-link" data-i18n="navFleet">Our Scooters</a>
+      <a href="#reviews" class="drawer-link" data-i18n="navReviews">Real Proof &amp; Reviews</a>
       <a href="#location" class="drawer-link" data-i18n="navLocation">Location</a>
     </nav>
     <div class="mobile-drawer-actions">
@@ -1615,7 +2159,7 @@
           </h1>
 
           <p class="hero-subtitle" data-i18n="heroSubtitle">
-            Family-run scooter rental in Nakula, Legian. Enjoy daily rentals or special long-term rates with well-maintained Honda bikes, clean helmets, and free delivery to your hotel, villa, or Bali Airport.
+            Family-run scooter rental in Nakula, Legian. Daily rentals and special long-term rates on Honda &amp; Yamaha scooters, clean helmets included, and free delivery to your hotel, villa, or Bali Airport.
           </p>
 
           <div class="hero-cta-group">
@@ -1645,6 +2189,20 @@
               <span data-i18n="heroBtnMaps">Open in Google Maps</span>
             </a>
           </div>
+
+          <!-- Real Fleet Quick Preview Strip -->
+          <a href="#fleet" class="hero-photo-strip">
+            <span class="thumb-stack" aria-hidden="true">
+              <img src="images/real-honda-pcx.jpg" alt="" width="44" height="44" />
+              <img src="images/real-yamaha-nmax.jpg" alt="" width="44" height="44" />
+              <img src="images/honda-scoopy-stylish.jpg" alt="" width="44" height="44" />
+              <img src="images/real-villa-delivery.jpg" alt="" width="44" height="44" />
+            </span>
+            <span class="strip-meta">
+              <strong data-i18n="stripTitle">12+ Well-Maintained Scooters Ready</strong>
+              <span data-i18n="stripLink">View real fleet &amp; delivery photos →</span>
+            </span>
+          </a>
 
           <div class="hero-stats">
             <div class="stat-item">
@@ -1676,14 +2234,20 @@
             <div class="form-group">
               <span class="form-label" data-i18n="labelModel">Choose Scooter</span>
               <div class="chip-grid" role="radiogroup" aria-label="Scooter model">
-                <button type="button" class="chip-option active" data-bike="Honda Beat" aria-pressed="true">
-                  <span>Honda Beat</span>
+                <button type="button" class="chip-option active" data-bike="Honda Scoopy" aria-pressed="true">
+                  <span>Honda Scoopy</span>
                   <span class="chip-check" aria-hidden="true">
                     <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
                   </span>
                 </button>
-                <button type="button" class="chip-option" data-bike="Honda Scoopy" aria-pressed="false">
-                  <span>Honda Scoopy</span>
+                <button type="button" class="chip-option" data-bike="Honda PCX" aria-pressed="false">
+                  <span>Honda PCX</span>
+                  <span class="chip-check" aria-hidden="true">
+                    <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  </span>
+                </button>
+                <button type="button" class="chip-option" data-bike="Yamaha NMAX" aria-pressed="false">
+                  <span>Yamaha NMAX</span>
                   <span class="chip-check" aria-hidden="true">
                     <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
                   </span>
@@ -1694,8 +2258,14 @@
                     <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
                   </span>
                 </button>
-                <button type="button" class="chip-option" data-bike="Honda PCX" aria-pressed="false">
-                  <span>Honda PCX</span>
+                <button type="button" class="chip-option" data-bike="Honda Beat / Spacy" aria-pressed="false">
+                  <span>Beat / Spacy</span>
+                  <span class="chip-check" aria-hidden="true">
+                    <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  </span>
+                </button>
+                <button type="button" class="chip-option" data-bike="Yamaha Lexi / Fino / Mio" aria-pressed="false">
+                  <span>Lexi / Fino / Mio</span>
                   <span class="chip-check" aria-hidden="true">
                     <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
                   </span>
@@ -1811,8 +2381,8 @@
                 <path d="m9 12 2 2 4-4"/>
               </svg>
             </div>
-            <h3 data-i18n="feat3Title">Clean, Serviced Honda Bikes</h3>
-            <p data-i18n="feat3Desc">Regularly maintained scooters with clean helmets included, ready for smooth cruising from Kuta &amp; Seminyak to Uluwatu or Ubud.</p>
+            <h3 data-i18n="feat3Title">Clean, Serviced Scooters</h3>
+            <p data-i18n="feat3Desc">Honda &amp; Yamaha units regularly serviced with clean helmets included, ready for Kuta, Seminyak, Canggu, Uluwatu, or Ubud.</p>
           </article>
 
           <article class="feature-card">
@@ -1826,18 +2396,73 @@
             <p data-i18n="feat4Desc">Available 24/7 with flexible daily pricing and special discounted rates for weekly or monthly rentals. Cash &amp; QRIS accepted.</p>
           </article>
         </div>
+
+        <!-- 2-Photo Editorial Story Strip -->
+        <div class="story-grid">
+          <button
+            type="button"
+            class="story-photo-card lightbox-trigger"
+            data-src="images/real-villa-delivery.jpg"
+            data-title-en="Real Free Villa Delivery in Bali"
+            data-title-id="Pengiriman Gratis Langsung ke Vila di Bali"
+            data-cap-en="Three clean scooters delivered directly to our guests' villa entrance—ready to ride with helmets."
+            data-cap-id="Tiga unit motor bersih diantar langsung ke depan vila tamu—siap pakai lengkap dengan helm."
+            data-wa-unit="Scooter with Free Villa Delivery"
+            aria-label="Zoom real villa delivery photo"
+          >
+            <img src="images/real-villa-delivery.jpg" alt="Three scooters delivered to a white sunlit Balinese villa" loading="lazy" />
+            <div class="story-scrim">
+              <div class="story-top-row">
+                <span class="photo-pill-dark" data-i18n="story1Tag">Real Handover Photo</span>
+                <span class="zoom-badge" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+                </span>
+              </div>
+              <div class="story-caption">
+                <strong data-i18n="story1Title">Delivered Straight to Your Villa Gate</strong>
+                <span data-i18n="story1Desc">No need to hunt for transport—we bring your scooters right to your stay in Legian, Kuta, Seminyak &amp; beyond.</span>
+              </div>
+            </div>
+          </button>
+
+          <button
+            type="button"
+            class="story-photo-card lightbox-trigger"
+            data-src="images/yamaha-mio-coastal.jpg"
+            data-title-en="Yamaha Mio Coastal Edition"
+            data-title-id="Yamaha Mio — Siap Keliling Pantai &amp; Tebing Bali"
+            data-cap-en="Nimble, fuel-efficient automatic scooter built for coastal Bali roads, beaches, and daily exploring."
+            data-cap-id="Motor matic lincah dan irit bensin, pas untuk jalanan pantai, tebing Uluwatu, hingga aktivitas harian."
+            data-wa-unit="Yamaha Mio Red"
+            aria-label="Zoom Bali coastal scooter photo"
+          >
+            <img src="images/yamaha-mio-coastal.jpg" alt="Red automatic scooter parked overlooking Bali coastline and green hills" loading="lazy" />
+            <div class="story-scrim">
+              <div class="story-top-row">
+                <span class="photo-pill-dark" data-i18n="story2Tag">Daily &amp; Long-Term Ready</span>
+                <span class="zoom-badge" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+                </span>
+              </div>
+              <div class="story-caption">
+                <strong data-i18n="story2Title">From Sunset Beaches to Ubud Hills</strong>
+                <span data-i18n="story2Desc">Pick agile 110cc city bikes or roomy 155–160cc touring scooters to match your itinerary.</span>
+              </div>
+            </div>
+          </button>
+        </div>
       </div>
     </section>
 
-    <!-- ================= FLEET & SERVICES ================= -->
+    <!-- ================= FLEET SHOWCASE (12 SCOOTERS WITH REAL PHOTOS) ================= -->
     <section class="band" id="fleet">
       <div class="container">
         <div class="section-head-split">
           <div class="section-head" style="margin-bottom: 0;">
-            <span class="eyebrow" data-i18n="fleetEyebrow">Popular Scooter Lineup</span>
-            <h2 class="section-title" data-i18n="fleetTitle">Choose the Right Bike for Your Trip.</h2>
+            <span class="eyebrow" data-i18n="fleetEyebrow">Our Scooter Lineup</span>
+            <h2 class="section-title" data-i18n="fleetTitle">Browse Our Bikes &amp; Tap to Book.</h2>
             <p class="section-desc" data-i18n="fleetDesc">
-              Daily rent with special rates for long-term stays. Tap any model to check today’s availability and best price on WhatsApp.
+              Tap any photo to zoom in full screen, or message us directly on WhatsApp to check today’s availability and daily / monthly special rates.
             </p>
           </div>
           <a
@@ -1850,144 +2475,447 @@
           >Ask Daily &amp; Monthly Rates</a>
         </div>
 
-        <div class="fleet-grid">
-          <!-- Honda Beat -->
-          <article class="fleet-card">
-            <div class="fleet-visual">
-              <span class="fleet-badge" data-i18n="badgeCity">City Agile</span>
-              <span class="fleet-cc">110 cc</span>
-              <svg width="128" height="84" viewBox="0 0 140 90" fill="none" aria-hidden="true">
-                <ellipse cx="70" cy="79" rx="50" ry="5" fill="#0B4F3F" fill-opacity="0.1"/>
-                <circle cx="34" cy="65" r="14" stroke="#0B4F3F" stroke-width="4" fill="#FFFFFF"/>
-                <circle cx="34" cy="65" r="5" fill="#0B4F3F"/>
-                <circle cx="106" cy="65" r="14" stroke="#0B4F3F" stroke-width="4" fill="#FFFFFF"/>
-                <circle cx="106" cy="65" r="5" fill="#0B4F3F"/>
-                <path d="M36 52L58 49L78 58L94 31L104 31" stroke="#0B4F3F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M40 43H70C74 43 77 46 77 50H42C38 50 36 46 40 43Z" fill="#0B4F3F"/>
-                <path d="M84 48L98 33L110 56H86" fill="#C85224" fill-opacity="0.18" stroke="#0B4F3F" stroke-width="3.5" stroke-linejoin="round"/>
-                <path d="M90 25H103" stroke="#C85224" stroke-width="4" stroke-linecap="round"/>
-              </svg>
-            </div>
-            <div class="fleet-body">
-              <h3 class="fleet-name">Honda Beat</h3>
-              <p class="fleet-desc" data-i18n="bike1Desc">Lightweight, nimble, and ultra fuel-efficient. Easy to park and navigate through Legian, Kuta, and Seminyak lanes.</p>
-              <div class="fleet-tags">
-                <span class="mini-tag" data-i18n="tagHelmets">2 Helmets</span>
-                <span class="mini-tag" data-i18n="tagEasyRide">Beginner Friendly</span>
-              </div>
-              <a
-                class="btn btn-whatsapp btn-sm btn-full wa-bike-btn"
-                data-bike-name="Honda Beat"
-                href="https://wa.me/628123657650?text=Halo%20Scooter%20Rental%20Nakula%20Legian!%20Is%20Honda%20Beat%20available%20to%20rent%3F"
-                target="_blank"
-                rel="noopener noreferrer"
-                data-i18n="btnAskBike"
-              >Check Availability on WA</a>
-            </div>
-          </article>
+        <!-- Category Filter Tabs -->
+        <div class="filter-bar">
+          <div class="filter-chips" role="group" aria-label="Filter scooters by category">
+            <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">
+              <span data-i18n="filterAll">All Scooters</span>
+              <span class="filter-count">12</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="maxi" aria-pressed="false">
+              <span data-i18n="filterMaxi">Maxi &amp; Comfort</span>
+              <span class="filter-count">3</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="stylish" aria-pressed="false">
+              <span data-i18n="filterStylish">Retro &amp; Stylish</span>
+              <span class="filter-count">3</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="agile" aria-pressed="false">
+              <span data-i18n="filterAgile">Daily Agile</span>
+              <span class="filter-count">6</span>
+            </button>
+          </div>
+          <div class="filter-status" id="fleet-status" role="status" aria-atomic="true">Showing 12 scooters</div>
+        </div>
 
-          <!-- Honda Scoopy -->
-          <article class="fleet-card">
-            <div class="fleet-visual">
-              <span class="fleet-badge" data-i18n="badgeStylish">Traveler Favorite</span>
-              <span class="fleet-cc">110 cc</span>
-              <svg width="128" height="84" viewBox="0 0 140 90" fill="none" aria-hidden="true">
-                <ellipse cx="70" cy="79" rx="50" ry="5" fill="#0B4F3F" fill-opacity="0.1"/>
-                <circle cx="35" cy="65" r="14" stroke="#0B4F3F" stroke-width="4" fill="#FFFFFF"/>
-                <circle cx="35" cy="65" r="5" fill="#C85224"/>
-                <circle cx="105" cy="65" r="14" stroke="#0B4F3F" stroke-width="4" fill="#FFFFFF"/>
-                <circle cx="105" cy="65" r="5" fill="#C85224"/>
-                <path d="M27 56C30 44 45 41 68 44L78 58H93L99 30" stroke="#0B4F3F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M36 42C44 38 62 38 71 43L69 49H37Z" fill="#C85224"/>
-                <path d="M87 56C91 40 99 34 108 38C113 41 114 50 112 56H87Z" fill="#0B4F3F" fill-opacity="0.14" stroke="#0B4F3F" stroke-width="3.5"/>
-                <circle cx="104" cy="27" r="5" stroke="#0B4F3F" stroke-width="3.5" fill="#FFFFFF"/>
-              </svg>
-            </div>
+        <div class="fleet-grid" id="fleet-grid">
+          <!-- 1. Honda PCX (Real Photo) -->
+          <article class="fleet-card" data-category="maxi">
+            <button
+              type="button"
+              class="fleet-photo-btn pos-low lightbox-trigger"
+              data-src="images/real-honda-pcx.jpg"
+              data-title-en="Honda PCX 150/160 — Real Unit (Bali DK Plate)"
+              data-title-id="Honda PCX 150/160 — Unit Asli (Plat DK Bali)"
+              data-cap-en="Pearl white Honda PCX parked outside a Bali cafe/hotel after delivery. Plush wide seat & huge under-seat storage."
+              data-cap-id="Honda PCX putih mutiara saat pengantaran di depan kafe/hotel Bali. Jok lebar empuk & bagasi ekstra luas."
+              data-wa-unit="Honda PCX"
+              aria-label="Zoom Honda PCX photo"
+            >
+              <img src="images/real-honda-pcx.jpg" alt="White Honda PCX scooter with Bali DK plate delivered outside a cafe" loading="lazy" />
+              <div class="fleet-photo-overlay"></div>
+              <span class="fleet-badge real-badge" data-i18n="badgeRealUnit">Real Unit · Bali DK</span>
+              <span class="fleet-cc">150 / 160 cc</span>
+              <span class="zoom-badge fleet-zoom-corner" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+              </span>
+            </button>
             <div class="fleet-body">
-              <h3 class="fleet-name">Honda Scoopy</h3>
-              <p class="fleet-desc" data-i18n="bike2Desc">Iconic Bali style with a comfortable low seat, smooth ride, and roomy under-seat storage for beach days and cafe hopping.</p>
-              <div class="fleet-tags">
-                <span class="mini-tag" data-i18n="tagHelmets">2 Helmets</span>
-                <span class="mini-tag" data-i18n="tagSurf">Surf Rack Optional</span>
+              <div class="fleet-header-row">
+                <h3 class="fleet-name">Honda PCX</h3>
+                <span class="fleet-color" data-i18n="colPearlWhite">Pearl White</span>
               </div>
-              <a
-                class="btn btn-whatsapp btn-sm btn-full wa-bike-btn"
-                data-bike-name="Honda Scoopy"
-                href="https://wa.me/628123657650?text=Halo%20Scooter%20Rental%20Nakula%20Legian!%20Is%20Honda%20Scoopy%20available%20to%20rent%3F"
-                target="_blank"
-                rel="noopener noreferrer"
-                data-i18n="btnAskBike"
-              >Check Availability on WA</a>
-            </div>
-          </article>
-
-          <!-- Honda Vario -->
-          <article class="fleet-card">
-            <div class="fleet-visual">
-              <span class="fleet-badge" data-i18n="badgeAllRound">All-Rounder</span>
-              <span class="fleet-cc">125 / 160 cc</span>
-              <svg width="128" height="84" viewBox="0 0 140 90" fill="none" aria-hidden="true">
-                <ellipse cx="70" cy="79" rx="52" ry="5" fill="#0B4F3F" fill-opacity="0.1"/>
-                <circle cx="33" cy="65" r="14.5" stroke="#0B4F3F" stroke-width="4" fill="#FFFFFF"/>
-                <circle cx="33" cy="65" r="5" fill="#0B4F3F"/>
-                <circle cx="107" cy="65" r="14.5" stroke="#0B4F3F" stroke-width="4" fill="#FFFFFF"/>
-                <circle cx="107" cy="65" r="5" fill="#0B4F3F"/>
-                <path d="M31 53L56 45L77 58H93L101 29L114 48" stroke="#0B4F3F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M38 42H73L75 49H39Z" fill="#0B4F3F"/>
-                <path d="M89 55L101 31L115 53H89Z" fill="#0B4F3F" fill-opacity="0.16" stroke="#0B4F3F" stroke-width="3.5" stroke-linejoin="round"/>
-                <path d="M93 24H107" stroke="#C85224" stroke-width="4" stroke-linecap="round"/>
-              </svg>
-            </div>
-            <div class="fleet-body">
-              <h3 class="fleet-name">Honda Vario</h3>
-              <p class="fleet-desc" data-i18n="bike3Desc">Confident power and stable handling for solo or two-up rides—ideal for day trips to Canggu, Uluwatu, or Ubud.</p>
-              <div class="fleet-tags">
-                <span class="mini-tag" data-i18n="tagHelmets">2 Helmets</span>
-                <span class="mini-tag" data-i18n="tagLongTerm">Long-Term Ready</span>
-              </div>
-              <a
-                class="btn btn-whatsapp btn-sm btn-full wa-bike-btn"
-                data-bike-name="Honda Vario"
-                href="https://wa.me/628123657650?text=Halo%20Scooter%20Rental%20Nakula%20Legian!%20Is%20Honda%20Vario%20available%20to%20rent%3F"
-                target="_blank"
-                rel="noopener noreferrer"
-                data-i18n="btnAskBike"
-              >Check Availability on WA</a>
-            </div>
-          </article>
-
-          <!-- Honda PCX -->
-          <article class="fleet-card">
-            <div class="fleet-visual">
-              <span class="fleet-badge" data-i18n="badgeComfort">Max Comfort</span>
-              <span class="fleet-cc">160 cc</span>
-              <svg width="128" height="84" viewBox="0 0 140 90" fill="none" aria-hidden="true">
-                <ellipse cx="70" cy="79" rx="54" ry="5" fill="#0B4F3F" fill-opacity="0.1"/>
-                <circle cx="31" cy="65" r="15" stroke="#0B4F3F" stroke-width="4" fill="#FFFFFF"/>
-                <circle cx="31" cy="65" r="5" fill="#C85224"/>
-                <circle cx="109" cy="65" r="15" stroke="#0B4F3F" stroke-width="4" fill="#FFFFFF"/>
-                <circle cx="109" cy="65" r="5" fill="#C85224"/>
-                <path d="M27 52C38 45 58 46 76 58H93L104 28L117 44" stroke="#0B4F3F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M35 42C47 39 61 42 74 47L72 52H36Z" fill="#0B4F3F"/>
-                <path d="M88 57L102 31C110 34 117 43 118 55H88Z" fill="#C85224" fill-opacity="0.16" stroke="#0B4F3F" stroke-width="3.5" stroke-linejoin="round"/>
-                <path d="M98 22L108 28" stroke="#C85224" stroke-width="4" stroke-linecap="round"/>
-              </svg>
-            </div>
-            <div class="fleet-body">
-              <h3 class="fleet-name">Honda PCX</h3>
-              <p class="fleet-desc" data-i18n="bike4Desc">Plush wide seat, extra legroom, and generous under-seat trunk. Built for effortless long-distance Bali adventures.</p>
+              <p class="fleet-desc" data-i18n="bikePcxDesc">Plush wide seat, extra legroom, and generous under-seat trunk. Effortless comfort for couples or long Bali road trips.</p>
               <div class="fleet-tags">
                 <span class="mini-tag" data-i18n="tagHelmets">2 Helmets</span>
                 <span class="mini-tag" data-i18n="tagTwoUp">Great for 2 Riders</span>
               </div>
-              <a
-                class="btn btn-whatsapp btn-sm btn-full wa-bike-btn"
-                data-bike-name="Honda PCX"
-                href="https://wa.me/628123657650?text=Halo%20Scooter%20Rental%20Nakula%20Legian!%20Is%20Honda%20PCX%20available%20to%20rent%3F"
-                target="_blank"
-                rel="noopener noreferrer"
-                data-i18n="btnAskBike"
-              >Check Availability on WA</a>
+              <a class="btn btn-whatsapp btn-sm btn-full wa-bike-btn" data-bike-name="Honda PCX" href="https://wa.me/628123657650?text=Halo%20Scooter%20Rental%20Nakula%20Legian!%20Is%20Honda%20PCX%20available%20to%20rent%3F" target="_blank" rel="noopener noreferrer" data-i18n="btnAskBike">Check Availability on WA</a>
+            </div>
+          </article>
+
+          <!-- 2. Yamaha NMAX (Real Photo) -->
+          <article class="fleet-card" data-category="maxi">
+            <button
+              type="button"
+              class="fleet-photo-btn pos-low lightbox-trigger"
+              data-src="images/real-yamaha-nmax.jpg"
+              data-title-en="Yamaha NMAX 155 — Real Units (Bali DK Plates)"
+              data-title-id="Yamaha NMAX 155 — Unit Asli (Plat DK Bali)"
+              data-cap-en="Our real matte black & matte grey Yamaha NMAX units ready with helmets. Strong 155cc engine for hills and highway comfort."
+              data-cap-id="Unit asli Yamaha NMAX hitam & abu matte siap pakai lengkap helm. Mesin 155cc bertenaga untuk tanjakan & touring."
+              data-wa-unit="Yamaha NMAX 155"
+              aria-label="Zoom Yamaha NMAX photo"
+            >
+              <img src="images/real-yamaha-nmax.jpg" alt="Two Yamaha NMAX scooters in matte black and grey with helmets in Bali" loading="lazy" />
+              <div class="fleet-photo-overlay"></div>
+              <span class="fleet-badge real-badge" data-i18n="badgeRealUnit">Real Unit · Bali DK</span>
+              <span class="fleet-cc">155 cc</span>
+              <span class="zoom-badge fleet-zoom-corner" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+              </span>
+            </button>
+            <div class="fleet-body">
+              <div class="fleet-header-row">
+                <h3 class="fleet-name">Yamaha NMAX</h3>
+                <span class="fleet-color" data-i18n="colMatteDuo">Black &amp; Grey</span>
+              </div>
+              <p class="fleet-desc" data-i18n="bikeNmaxDesc">Bali’s favorite maxi scooter. Powerful 155cc engine, relaxed riding posture, and smooth stability to Uluwatu, Canggu, or Ubud.</p>
+              <div class="fleet-tags">
+                <span class="mini-tag" data-i18n="tagHelmets">2 Helmets</span>
+                <span class="mini-tag" data-i18n="tagTouring">Touring Comfort</span>
+              </div>
+              <a class="btn btn-whatsapp btn-sm btn-full wa-bike-btn" data-bike-name="Yamaha NMAX" href="https://wa.me/628123657650?text=Halo%20Scooter%20Rental%20Nakula%20Legian!%20Is%20Yamaha%20NMAX%20available%20to%20rent%3F" target="_blank" rel="noopener noreferrer" data-i18n="btnAskBike">Check Availability on WA</a>
+            </div>
+          </article>
+
+          <!-- 3. Yamaha Lexi (Real Photo) -->
+          <article class="fleet-card" data-category="maxi">
+            <button
+              type="button"
+              class="fleet-photo-btn pos-low lightbox-trigger"
+              data-src="images/real-yamaha-lexi.jpg"
+              data-title-en="Yamaha Lexi 125 — Real Unit (Bali DK Plate)"
+              data-title-id="Yamaha Lexi 125 — Unit Asli (Plat DK Bali)"
+              data-cap-en="Real matte bronze Yamaha Lexi 125 with flat spacious footboard—great for legroom and carrying beach bags."
+              data-cap-id="Unit asli Yamaha Lexi 125 matte bronze dengan dek kaki datar luas—nyaman dan praktis membawa tas pantai."
+              data-wa-unit="Yamaha Lexi 125"
+              aria-label="Zoom Yamaha Lexi photo"
+            >
+              <img src="images/real-yamaha-lexi.jpg" alt="Matte bronze Yamaha Lexi 125 scooter with Bali DK plate outdoors" loading="lazy" />
+              <div class="fleet-photo-overlay"></div>
+              <span class="fleet-badge real-badge" data-i18n="badgeRealUnit">Real Unit · Bali DK</span>
+              <span class="fleet-cc">125 cc</span>
+              <span class="zoom-badge fleet-zoom-corner" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+              </span>
+            </button>
+            <div class="fleet-body">
+              <div class="fleet-header-row">
+                <h3 class="fleet-name">Yamaha Lexi</h3>
+                <span class="fleet-color" data-i18n="colBronze">Matte Bronze</span>
+              </div>
+              <p class="fleet-desc" data-i18n="bikeLexiDesc">Maxi comfort with a flat, roomy floorboard—lighter than NMAX yet extra spacious for tall riders and day bags.</p>
+              <div class="fleet-tags">
+                <span class="mini-tag" data-i18n="tagHelmets">2 Helmets</span>
+                <span class="mini-tag" data-i18n="tagFlatDeck">Spacious Deck</span>
+              </div>
+              <a class="btn btn-whatsapp btn-sm btn-full wa-bike-btn" data-bike-name="Yamaha Lexi" href="https://wa.me/628123657650?text=Halo%20Scooter%20Rental%20Nakula%20Legian!%20Is%20Yamaha%20Lexi%20available%20to%20rent%3F" target="_blank" rel="noopener noreferrer" data-i18n="btnAskBike">Check Availability on WA</a>
+            </div>
+          </article>
+
+          <!-- 4. Honda Scoopy Stylish -->
+          <article class="fleet-card" data-category="stylish">
+            <button
+              type="button"
+              class="fleet-photo-btn lightbox-trigger"
+              data-src="images/honda-scoopy-stylish.jpg"
+              data-title-en="Honda Scoopy Stylish — Navy Blue &amp; Brown Seat"
+              data-title-id="Honda Scoopy Stylish — Biru Navy &amp; Jok Cokelat"
+              data-cap-en="Classic navy blue Honda Scoopy Stylish with brown saddle—smooth, easy to handle, and iconic for Seminyak & Legian."
+              data-cap-id="Honda Scoopy Stylish biru navy dengan jok cokelat—halus, mudah dikendarai, dan stylish untuk keliling Seminyak & Legian."
+              data-wa-unit="Honda Scoopy Stylish (Navy)"
+              aria-label="Zoom Honda Scoopy Stylish photo"
+            >
+              <img src="images/honda-scoopy-stylish.jpg" alt="Navy blue Honda Scoopy Stylish with brown seat parked in Bali street" loading="lazy" />
+              <div class="fleet-photo-overlay"></div>
+              <span class="fleet-badge" data-i18n="badgeStylish">Traveler Favorite</span>
+              <span class="fleet-cc">110 cc</span>
+              <span class="zoom-badge fleet-zoom-corner" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+              </span>
+            </button>
+            <div class="fleet-body">
+              <div class="fleet-header-row">
+                <h3 class="fleet-name">Honda Scoopy Stylish</h3>
+                <span class="fleet-color" data-i18n="colNavy">Navy Blue</span>
+              </div>
+              <p class="fleet-desc" data-i18n="bikeScoopy1Desc">Iconic retro-modern Bali scooter with low comfortable seat and spacious under-seat trunk for beach days &amp; cafe hopping.</p>
+              <div class="fleet-tags">
+                <span class="mini-tag" data-i18n="tagHelmets">2 Helmets</span>
+                <span class="mini-tag" data-i18n="tagSurf">Surf Rack Optional</span>
+              </div>
+              <a class="btn btn-whatsapp btn-sm btn-full wa-bike-btn" data-bike-name="Honda Scoopy Stylish" href="https://wa.me/628123657650?text=Halo%20Scooter%20Rental%20Nakula%20Legian!%20Is%20Honda%20Scoopy%20Stylish%20available%20to%20rent%3F" target="_blank" rel="noopener noreferrer" data-i18n="btnAskBike">Check Availability on WA</a>
+            </div>
+          </article>
+
+          <!-- 5. Honda Scoopy Sporty -->
+          <article class="fleet-card" data-category="stylish">
+            <button
+              type="button"
+              class="fleet-photo-btn lightbox-trigger"
+              data-src="images/honda-scoopy-sporty.jpg"
+              data-title-en="Honda Scoopy Sporty — Red &amp; Black"
+              data-title-id="Honda Scoopy Sporty — Merah &amp; Hitam"
+              data-cap-en="Bold red-and-black Honda Scoopy PGM-FI. Fuel-efficient, easy to park, and comfortable for everyday rides."
+              data-cap-id="Honda Scoopy PGM-FI warna merah hitam yang sporty. Irit bensin, mudah diparkir, dan nyaman dipakai harian."
+              data-wa-unit="Honda Scoopy Sporty (Red/Black)"
+              aria-label="Zoom Honda Scoopy Sporty photo"
+            >
+              <img src="images/honda-scoopy-sporty.jpg" alt="Red and black Honda Scoopy Sporty scooter at a warm Bali courtyard" loading="lazy" />
+              <div class="fleet-photo-overlay"></div>
+              <span class="fleet-badge" data-i18n="badgeSporty">Sporty Retro</span>
+              <span class="fleet-cc">110 cc</span>
+              <span class="zoom-badge fleet-zoom-corner" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+              </span>
+            </button>
+            <div class="fleet-body">
+              <div class="fleet-header-row">
+                <h3 class="fleet-name">Honda Scoopy Sporty</h3>
+                <span class="fleet-color" data-i18n="colRedBlack">Red &amp; Black</span>
+              </div>
+              <p class="fleet-desc" data-i18n="bikeScoopy2Desc">Playful sporty styling paired with smooth PGM-FI fuel efficiency. Great balance of charm, agility, and comfort.</p>
+              <div class="fleet-tags">
+                <span class="mini-tag" data-i18n="tagHelmets">2 Helmets</span>
+                <span class="mini-tag" data-i18n="tagEasyRide">Beginner Friendly</span>
+              </div>
+              <a class="btn btn-whatsapp btn-sm btn-full wa-bike-btn" data-bike-name="Honda Scoopy Sporty" href="https://wa.me/628123657650?text=Halo%20Scooter%20Rental%20Nakula%20Legian!%20Is%20Honda%20Scoopy%20Sporty%20available%20to%20rent%3F" target="_blank" rel="noopener noreferrer" data-i18n="btnAskBike">Check Availability on WA</a>
+            </div>
+          </article>
+
+          <!-- 6. Yamaha Fino -->
+          <article class="fleet-card" data-category="stylish">
+            <button
+              type="button"
+              class="fleet-photo-btn lightbox-trigger"
+              data-src="images/yamaha-fino-white.jpg"
+              data-title-en="Yamaha Fino — Classic Pearl White"
+              data-title-id="Yamaha Fino — Putih Mutiara Klasik"
+              data-cap-en="Elegant pearl white Yamaha Fino with vintage brown seat. Lightweight, quiet, and photo-ready along Bali's coast."
+              data-cap-id="Yamaha Fino putih mutiara elegan dengan jok cokelat klasik. Ringan, halus, dan estetik untuk keliling pesisir Bali."
+              data-wa-unit="Yamaha Fino White"
+              aria-label="Zoom Yamaha Fino photo"
+            >
+              <img src="images/yamaha-fino-white.jpg" alt="Pearl white Yamaha Fino classic scooter with brown seat overlooking Bali ocean" loading="lazy" />
+              <div class="fleet-photo-overlay"></div>
+              <span class="fleet-badge" data-i18n="badgeClassic">Classic Chic</span>
+              <span class="fleet-cc">125 cc</span>
+              <span class="zoom-badge fleet-zoom-corner" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+              </span>
+            </button>
+            <div class="fleet-body">
+              <div class="fleet-header-row">
+                <h3 class="fleet-name">Yamaha Fino</h3>
+                <span class="fleet-color" data-i18n="colWhiteBrown">White &amp; Brown</span>
+              </div>
+              <p class="fleet-desc" data-i18n="bikeFinoDesc">Timeless European-inspired curves with a soft brown saddle and peppy 125cc engine—super light and effortless to ride.</p>
+              <div class="fleet-tags">
+                <span class="mini-tag" data-i18n="tagHelmets">2 Helmets</span>
+                <span class="mini-tag" data-i18n="tagEasyRide">Beginner Friendly</span>
+              </div>
+              <a class="btn btn-whatsapp btn-sm btn-full wa-bike-btn" data-bike-name="Yamaha Fino" href="https://wa.me/628123657650?text=Halo%20Scooter%20Rental%20Nakula%20Legian!%20Is%20Yamaha%20Fino%20available%20to%20rent%3F" target="_blank" rel="noopener noreferrer" data-i18n="btnAskBike">Check Availability on WA</a>
+            </div>
+          </article>
+
+          <!-- 7. Honda Vario -->
+          <article class="fleet-card" data-category="agile">
+            <button
+              type="button"
+              class="fleet-photo-btn lightbox-trigger"
+              data-src="images/honda-vario-white.jpg"
+              data-title-en="Honda Vario — White &amp; Blue"
+              data-title-id="Honda Vario — Putih &amp; Biru"
+              data-cap-en="Reliable all-rounder Honda Vario with crisp handling and strong acceleration for city streets and day trips."
+              data-cap-id="Honda Vario serba bisa dengan handling mantap dan tarikan responsif untuk dalam kota maupun perjalanan jauh."
+              data-wa-unit="Honda Vario"
+              aria-label="Zoom Honda Vario photo"
+            >
+              <img src="images/honda-vario-white.jpg" alt="White and blue Honda Vario scooter parked on a Bali street at golden hour" loading="lazy" />
+              <div class="fleet-photo-overlay"></div>
+              <span class="fleet-badge" data-i18n="badgeAllRound">All-Rounder</span>
+              <span class="fleet-cc">125 cc</span>
+              <span class="zoom-badge fleet-zoom-corner" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+              </span>
+            </button>
+            <div class="fleet-body">
+              <div class="fleet-header-row">
+                <h3 class="fleet-name">Honda Vario</h3>
+                <span class="fleet-color" data-i18n="colWhiteBlue">White &amp; Blue</span>
+              </div>
+              <p class="fleet-desc" data-i18n="bikeVarioDesc">Confident power and stable handling for solo or two-up rides—ideal for day trips to Canggu, Uluwatu, or Ubud.</p>
+              <div class="fleet-tags">
+                <span class="mini-tag" data-i18n="tagHelmets">2 Helmets</span>
+                <span class="mini-tag" data-i18n="tagLongTerm">Long-Term Ready</span>
+              </div>
+              <a class="btn btn-whatsapp btn-sm btn-full wa-bike-btn" data-bike-name="Honda Vario" href="https://wa.me/628123657650?text=Halo%20Scooter%20Rental%20Nakula%20Legian!%20Is%20Honda%20Vario%20available%20to%20rent%3F" target="_blank" rel="noopener noreferrer" data-i18n="btnAskBike">Check Availability on WA</a>
+            </div>
+          </article>
+
+          <!-- 8. Honda Beat -->
+          <article class="fleet-card" data-category="agile">
+            <button
+              type="button"
+              class="fleet-photo-btn lightbox-trigger"
+              data-src="images/honda-beat-black.jpg"
+              data-title-en="Honda Beat — Sleek Black"
+              data-title-id="Honda Beat — Hitam Elegan"
+              data-cap-en="Lightweight, nimble Honda Beat in sleek black. Ultra fuel-efficient and super easy to park anywhere in Legian or Kuta."
+              data-cap-id="Honda Beat hitam yang ringan dan lincah. Sangat irit bahan bakar serta mudah diparkir di area Legian & Kuta."
+              data-wa-unit="Honda Beat Black"
+              aria-label="Zoom Honda Beat photo"
+            >
+              <img src="images/honda-beat-black.jpg" alt="Sleek black Honda Beat scooter on a sunlit Bali country road" loading="lazy" />
+              <div class="fleet-photo-overlay"></div>
+              <span class="fleet-badge" data-i18n="badgeCity">City Agile</span>
+              <span class="fleet-cc">110 cc</span>
+              <span class="zoom-badge fleet-zoom-corner" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+              </span>
+            </button>
+            <div class="fleet-body">
+              <div class="fleet-header-row">
+                <h3 class="fleet-name">Honda Beat</h3>
+                <span class="fleet-color" data-i18n="colBlack">Sleek Black</span>
+              </div>
+              <p class="fleet-desc" data-i18n="bikeBeatDesc">Lightweight, nimble, and ultra fuel-efficient. Easy to park and weave smoothly through Legian, Kuta, and Seminyak lanes.</p>
+              <div class="fleet-tags">
+                <span class="mini-tag" data-i18n="tagHelmets">2 Helmets</span>
+                <span class="mini-tag" data-i18n="tagFuel">Fuel Saver</span>
+              </div>
+              <a class="btn btn-whatsapp btn-sm btn-full wa-bike-btn" data-bike-name="Honda Beat" href="https://wa.me/628123657650?text=Halo%20Scooter%20Rental%20Nakula%20Legian!%20Is%20Honda%20Beat%20available%20to%20rent%3F" target="_blank" rel="noopener noreferrer" data-i18n="btnAskBike">Check Availability on WA</a>
+            </div>
+          </article>
+
+          <!-- 9. Honda Spacy -->
+          <article class="fleet-card" data-category="agile">
+            <button
+              type="button"
+              class="fleet-photo-btn lightbox-trigger"
+              data-src="images/honda-spacy-white.jpg"
+              data-title-en="Honda Spacy — Extra-Large Storage"
+              data-title-id="Honda Spacy — Bagasi Super Luas"
+              data-cap-en="Practical Honda Spacy with wide seat and extra-spacious under-seat helmet box—ideal for shopping and long stays."
+              data-cap-id="Honda Spacy praktis dengan jok lebar dan bagasi helm super lega—pas untuk belanja maupun sewa bulanan."
+              data-wa-unit="Honda Spacy"
+              aria-label="Zoom Honda Spacy photo"
+            >
+              <img src="images/honda-spacy-white.jpg" alt="White and black Honda Spacy scooter parked by a cozy coffee shop" loading="lazy" />
+              <div class="fleet-photo-overlay"></div>
+              <span class="fleet-badge" data-i18n="badgeStorage">Big Storage</span>
+              <span class="fleet-cc">110 cc</span>
+              <span class="zoom-badge fleet-zoom-corner" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+              </span>
+            </button>
+            <div class="fleet-body">
+              <div class="fleet-header-row">
+                <h3 class="fleet-name">Honda Spacy</h3>
+                <span class="fleet-color" data-i18n="colWhiteBlack">White &amp; Black</span>
+              </div>
+              <p class="fleet-desc" data-i18n="bikeSpacyDesc">Famous for its extra-wide seat and huge helm-in trunk. A smart, budget-friendly pick for daily errands or monthly stays.</p>
+              <div class="fleet-tags">
+                <span class="mini-tag" data-i18n="tagHelmets">2 Helmets</span>
+                <span class="mini-tag" data-i18n="tagLongTerm">Long-Term Ready</span>
+              </div>
+              <a class="btn btn-whatsapp btn-sm btn-full wa-bike-btn" data-bike-name="Honda Spacy" href="https://wa.me/628123657650?text=Halo%20Scooter%20Rental%20Nakula%20Legian!%20Is%20Honda%20Spacy%20available%20to%20rent%3F" target="_blank" rel="noopener noreferrer" data-i18n="btnAskBike">Check Availability on WA</a>
+            </div>
+          </article>
+
+          <!-- 10. Yamaha Mio Tosca -->
+          <article class="fleet-card" data-category="agile">
+            <button
+              type="button"
+              class="fleet-photo-btn lightbox-trigger"
+              data-src="images/yamaha-mio-tosca.jpg"
+              data-title-en="Yamaha Mio Sporty — Turquoise Blue"
+              data-title-id="Yamaha Mio Sporty — Biru Tosca"
+              data-cap-en="Fresh turquoise Yamaha Mio—compact, breezy, and super easy to maneuver along Bali's beach roads."
+              data-cap-id="Yamaha Mio warna biru tosca segar—ringkas, ringan, dan gesit untuk jalanan pantai Bali."
+              data-wa-unit="Yamaha Mio Tosca"
+              aria-label="Zoom Yamaha Mio Tosca photo"
+            >
+              <img src="images/yamaha-mio-tosca.jpg" alt="Turquoise Yamaha Mio scooter with Bali volcano view in background" loading="lazy" />
+              <div class="fleet-photo-overlay"></div>
+              <span class="fleet-badge" data-i18n="badgeValue">Budget Friendly</span>
+              <span class="fleet-cc">115 cc</span>
+              <span class="zoom-badge fleet-zoom-corner" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+              </span>
+            </button>
+            <div class="fleet-body">
+              <div class="fleet-header-row">
+                <h3 class="fleet-name">Yamaha Mio</h3>
+                <span class="fleet-color" data-i18n="colTosca">Turquoise</span>
+              </div>
+              <p class="fleet-desc" data-i18n="bikeMio1Desc">Compact, feather-light, and easy to handle for solo travelers looking for an affordable, eye-catching Bali ride.</p>
+              <div class="fleet-tags">
+                <span class="mini-tag" data-i18n="tagHelmets">2 Helmets</span>
+                <span class="mini-tag" data-i18n="tagEasyRide">Beginner Friendly</span>
+              </div>
+              <a class="btn btn-whatsapp btn-sm btn-full wa-bike-btn" data-bike-name="Yamaha Mio (Turquoise)" href="https://wa.me/628123657650?text=Halo%20Scooter%20Rental%20Nakula%20Legian!%20Is%20Yamaha%20Mio%20Turquoise%20available%20to%20rent%3F" target="_blank" rel="noopener noreferrer" data-i18n="btnAskBike">Check Availability on WA</a>
+            </div>
+          </article>
+
+          <!-- 11. Yamaha Mio Soul Black -->
+          <article class="fleet-card" data-category="agile">
+            <button
+              type="button"
+              class="fleet-photo-btn lightbox-trigger"
+              data-src="images/yamaha-mio-black.jpg"
+              data-title-en="Yamaha Mio Soul — Matte Black"
+              data-title-id="Yamaha Mio Soul — Hitam Matte"
+              data-cap-en="Clean stealth-black Yamaha Mio Soul ready for daily Legian cruises and long-term villa stays."
+              data-cap-id="Yamaha Mio Soul hitam matte yang gagah, siap untuk perjalanan harian di Legian maupun sewa bulanan."
+              data-wa-unit="Yamaha Mio Soul Black"
+              aria-label="Zoom Yamaha Mio Soul Black photo"
+            >
+              <img src="images/yamaha-mio-black.jpg" alt="Matte black Yamaha Mio Soul scooter parked beside a tropical Bali villa pool" loading="lazy" />
+              <div class="fleet-photo-overlay"></div>
+              <span class="fleet-badge" data-i18n="badgeCity">City Agile</span>
+              <span class="fleet-cc">115 cc</span>
+              <span class="zoom-badge fleet-zoom-corner" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+              </span>
+            </button>
+            <div class="fleet-body">
+              <div class="fleet-header-row">
+                <h3 class="fleet-name">Yamaha Mio Soul</h3>
+                <span class="fleet-color" data-i18n="colBlack">Matte Black</span>
+              </div>
+              <p class="fleet-desc" data-i18n="bikeMio2Desc">Sleek all-black automatic with punchy low-end acceleration—ideal for navigating lively Bali streets with ease.</p>
+              <div class="fleet-tags">
+                <span class="mini-tag" data-i18n="tagHelmets">2 Helmets</span>
+                <span class="mini-tag" data-i18n="tagFuel">Fuel Saver</span>
+              </div>
+              <a class="btn btn-whatsapp btn-sm btn-full wa-bike-btn" data-bike-name="Yamaha Mio Soul (Black)" href="https://wa.me/628123657650?text=Halo%20Scooter%20Rental%20Nakula%20Legian!%20Is%20Yamaha%20Mio%20Soul%20Black%20available%20to%20rent%3F" target="_blank" rel="noopener noreferrer" data-i18n="btnAskBike">Check Availability on WA</a>
+            </div>
+          </article>
+
+          <!-- 12. Yamaha Mio Sporty Red -->
+          <article class="fleet-card" data-category="agile">
+            <button
+              type="button"
+              class="fleet-photo-btn lightbox-trigger"
+              data-src="images/yamaha-mio-red.jpg"
+              data-title-en="Yamaha Mio Sporty — Crimson Red"
+              data-title-id="Yamaha Mio Sporty — Merah Sporty"
+              data-cap-en="Bright crimson Yamaha Mio Sporty—economical, light, and ready for free delivery straight to your hotel or villa."
+              data-cap-id="Yamaha Mio Sporty merah terang—ekonomis, ringan, dan siap antar gratis langsung ke hotel atau vila Anda."
+              data-wa-unit="Yamaha Mio Sporty Red"
+              aria-label="Zoom Yamaha Mio Sporty Red photo"
+            >
+              <img src="images/yamaha-mio-red.jpg" alt="Crimson red Yamaha Mio Sporty scooter parked by a Bali sunset villa pool" loading="lazy" />
+              <div class="fleet-photo-overlay"></div>
+              <span class="fleet-badge" data-i18n="badgeValue">Budget Friendly</span>
+              <span class="fleet-cc">115 cc</span>
+              <span class="zoom-badge fleet-zoom-corner" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+              </span>
+            </button>
+            <div class="fleet-body">
+              <div class="fleet-header-row">
+                <h3 class="fleet-name">Yamaha Mio Sporty</h3>
+                <span class="fleet-color" data-i18n="colRed">Crimson Red</span>
+              </div>
+              <p class="fleet-desc" data-i18n="bikeMio3Desc">Reliable, economical everyday scooter with great value on both daily and special monthly Bali rental rates.</p>
+              <div class="fleet-tags">
+                <span class="mini-tag" data-i18n="tagHelmets">2 Helmets</span>
+                <span class="mini-tag" data-i18n="tagLongTerm">Long-Term Ready</span>
+              </div>
+              <a class="btn btn-whatsapp btn-sm btn-full wa-bike-btn" data-bike-name="Yamaha Mio Sporty (Red)" href="https://wa.me/628123657650?text=Halo%20Scooter%20Rental%20Nakula%20Legian!%20Is%20Yamaha%20Mio%20Sporty%20Red%20available%20to%20rent%3F" target="_blank" rel="noopener noreferrer" data-i18n="btnAskBike">Check Availability on WA</a>
             </div>
           </article>
         </div>
@@ -2065,13 +2993,13 @@
       </div>
     </section>
 
-    <!-- ================= REVIEWS ================= -->
+    <!-- ================= REAL PROOF GALLERY & GOOGLE REVIEWS ================= -->
     <section class="band" id="reviews">
       <div class="container">
         <div class="section-head-split">
           <div class="section-head" style="margin-bottom: 0;">
-            <span class="eyebrow" data-i18n="revEyebrow">Trusted by Travelers</span>
-            <h2 class="section-title" data-i18n="revTitle">What Riders Say on Google.</h2>
+            <span class="eyebrow" data-i18n="revEyebrow">Real Photos &amp; Verified Reviews</span>
+            <h2 class="section-title" data-i18n="revTitle">Real Units on Bali Roads, Trusted by Travelers.</h2>
           </div>
 
           <a
@@ -2092,6 +3020,118 @@
               <span class="rating-count" data-i18n="revCount">158 Google Reviews →</span>
             </div>
           </a>
+        </div>
+
+        <!-- Real Handover & On-Site Proof Photos -->
+        <div class="proof-heading">
+          <h3 data-i18n="proofTitle">Real Delivery &amp; Fleet Snapshots</h3>
+          <span class="proof-hint" data-i18n="proofHint">Tap any photo to inspect full size</span>
+        </div>
+
+        <div class="proof-grid">
+          <button
+            type="button"
+            class="proof-card lightbox-trigger"
+            data-src="images/real-villa-delivery.jpg"
+            data-title-en="Real Villa Delivery — 3 Scooters Handed Over"
+            data-title-id="Bukti Pengiriman Vila — 3 Motor Siap Pakai"
+            data-cap-en="Free delivery directly to guests' villa in Bali with helmets and Bali DK plates."
+            data-cap-id="Gratis pengantaran langsung ke vila tamu di Bali lengkap dengan helm dan plat DK resmi."
+            data-wa-unit="Scooter with Free Villa Delivery"
+            aria-label="Inspect real villa delivery photo"
+          >
+            <img src="images/real-villa-delivery.jpg" alt="Real delivery of three scooters parked at a Balinese villa" loading="lazy" />
+            <div class="proof-overlay">
+              <div class="proof-top">
+                <span class="proof-tag" data-i18n="proofTag1">Villa Delivery</span>
+                <span class="zoom-badge" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+                </span>
+              </div>
+              <div class="proof-caption">
+                <strong data-i18n="proof1Title">Direct Villa Drop-Off</strong>
+                <span data-i18n="proof1Desc">3 scooters delivered on time</span>
+              </div>
+            </div>
+          </button>
+
+          <button
+            type="button"
+            class="proof-card lightbox-trigger"
+            data-src="images/real-honda-pcx.jpg"
+            data-title-en="Honda PCX &amp; Scoopy — Cafe &amp; Hotel Handover"
+            data-title-id="Honda PCX &amp; Scoopy — Pengantaran Hotel &amp; Kafe"
+            data-cap-en="Clean white Honda PCX and red Scoopy ready outside a hotel/cafe in Bali."
+            data-cap-id="Honda PCX putih dan Scoopy merah bersih saat pengantaran di depan kafe/hotel Bali."
+            data-wa-unit="Honda PCX or Scoopy"
+            aria-label="Inspect real Honda PCX handover photo"
+          >
+            <img src="images/real-honda-pcx.jpg" alt="Real white Honda PCX and red Scoopy parked outside a Bali cafe" loading="lazy" />
+            <div class="proof-overlay">
+              <div class="proof-top">
+                <span class="proof-tag">DK 5868 UAP</span>
+                <span class="zoom-badge" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+                </span>
+              </div>
+              <div class="proof-caption">
+                <strong data-i18n="proof2Title">PCX &amp; Scoopy Handover</strong>
+                <span data-i18n="proof2Desc">Clean units, ready to ride</span>
+              </div>
+            </div>
+          </button>
+
+          <button
+            type="button"
+            class="proof-card lightbox-trigger"
+            data-src="images/real-yamaha-nmax.jpg"
+            data-title-en="Twin Yamaha NMAX 155 — Helmets Included"
+            data-title-id="Unit Kembar Yamaha NMAX 155 — Termasuk Helm"
+            data-cap-en="Two clean Yamaha NMAX units (DK 5434 OX & DK 2698 FV) prepared with helmets for riders."
+            data-cap-id="Dua unit Yamaha NMAX terawat (DK 5434 OX & DK 2698 FV) lengkap dengan helm untuk tamu."
+            data-wa-unit="Yamaha NMAX 155"
+            aria-label="Inspect real Yamaha NMAX units photo"
+          >
+            <img src="images/real-yamaha-nmax.jpg" alt="Real matte black and grey Yamaha NMAX scooters with helmets in Bali" loading="lazy" />
+            <div class="proof-overlay">
+              <div class="proof-top">
+                <span class="proof-tag">DK 5434 OX</span>
+                <span class="zoom-badge" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+                </span>
+              </div>
+              <div class="proof-caption">
+                <strong data-i18n="proof3Title">NMAX Duo + Helmets</strong>
+                <span data-i18n="proof3Desc">Popular for couples &amp; friends</span>
+              </div>
+            </div>
+          </button>
+
+          <button
+            type="button"
+            class="proof-card lightbox-trigger"
+            data-src="images/real-yamaha-lexi.jpg"
+            data-title-en="Yamaha Lexi 125 — Real Bali DK Unit"
+            data-title-id="Yamaha Lexi 125 — Unit Asli Plat DK Bali"
+            data-cap-en="Well-maintained Yamaha Lexi 125 (DK 4375 FAR) with clean tires, mirrors, and serviced engine."
+            data-cap-id="Yamaha Lexi 125 terawat (DK 4375 FAR) dengan ban, spion, dan mesin rutin diservis."
+            data-wa-unit="Yamaha Lexi 125"
+            aria-label="Inspect real Yamaha Lexi unit photo"
+          >
+            <img src="images/real-yamaha-lexi.jpg" alt="Real matte bronze Yamaha Lexi 125 scooter with Bali DK plate" loading="lazy" />
+            <div class="proof-overlay">
+              <div class="proof-top">
+                <span class="proof-tag">DK 4375 FAR</span>
+                <span class="zoom-badge" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+                </span>
+              </div>
+              <div class="proof-caption">
+                <strong data-i18n="proof4Title">Well-Serviced Lexi 125</strong>
+                <span data-i18n="proof4Desc">Inspected before every trip</span>
+              </div>
+            </div>
+          </button>
         </div>
 
         <div class="topics-row" aria-label="Popular review mentions">
@@ -2373,6 +3413,43 @@
     <span data-i18n="fabLabel">Chat WhatsApp</span>
   </a>
 
+  <!-- ================= ACCESSIBLE PHOTO LIGHTBOX ================= -->
+  <div class="lightbox" id="photo-lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-title" aria-hidden="true">
+    <div class="lightbox-panel">
+      <div class="lightbox-stage">
+        <span class="lb-counter" id="lb-counter">1 / 1</span>
+        <img id="lb-img" src="" alt="" />
+        <button type="button" class="lb-icon-btn lb-close" id="lb-close" aria-label="Close photo preview">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+        <button type="button" class="lb-icon-btn lb-prev" id="lb-prev" aria-label="Previous photo">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <button type="button" class="lb-icon-btn lb-next" id="lb-next" aria-label="Next photo">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+      </div>
+      <div class="lightbox-footer">
+        <div class="lb-meta">
+          <h3 id="lb-title">Scooter Photo</h3>
+          <p id="lb-caption"></p>
+        </div>
+        <a
+          class="btn btn-whatsapp btn-sm"
+          id="lb-wa-btn"
+          href="https://wa.me/628123657650"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.34.14 11.92c0 2.1.55 4.15 1.59 5.95L0 24l6.31-1.65a11.88 11.88 0 0 0 5.75 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.19-1.24-6.18-3.47-8.42ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.52-5.25c0-5.46 4.44-9.9 9.91-9.9 2.65 0 5.14 1.03 7.01 2.91a9.84 9.84 0 0 1 2.9 7c0 5.46-4.45 9.87-9.91 9.87Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.08 4.5.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
+          </svg>
+          <span data-i18n="lbAskWa">Ask This Unit on WA</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
   <script>
     (function () {
       const WA_NUMBER = '628123657650';
@@ -2382,17 +3459,19 @@
         en: {
           navSub: 'Legian, Bali · Open 24 Hours',
           navAbout: 'Why Us',
-          navFleet: 'Scooters',
-          navReviews: 'Reviews',
+          navFleet: 'Our Scooters',
+          navReviews: 'Real Proof & Reviews',
           navLocation: 'Location',
           navWa: 'WhatsApp',
           btnMapsShort: 'Google Maps',
           heroBadgeOpen: 'Open 24 Hours · Legian, Bali',
           heroReviewCount: '(158 Google Reviews)',
           heroTitle: 'Explore Bali Freely on a <span class="highlight">Clean, Reliable Scooter.</span>',
-          heroSubtitle: 'Family-run scooter rental in Nakula, Legian. Enjoy daily rentals or special long-term rates with well-maintained Honda bikes, clean helmets, and free delivery to your hotel, villa, or Bali Airport.',
+          heroSubtitle: 'Family-run scooter rental in Nakula, Legian. Daily rentals and special long-term rates on Honda & Yamaha scooters, clean helmets included, and free delivery to your hotel, villa, or Bali Airport.',
           heroBtnWa: 'Book via WhatsApp',
           heroBtnMaps: 'Open in Google Maps',
+          stripTitle: '12+ Well-Maintained Scooters Ready',
+          stripLink: 'View real fleet & delivery photos →',
           stat1: '158 Verified Reviews',
           stat2: 'Open Every Day',
           stat3Val: 'Free',
@@ -2420,27 +3499,63 @@
           feat1Desc: 'Owned and operated by Ibu Gusti & family. Fluent English & Indonesian communication, plus helpful local tips around Bali.',
           feat2Title: 'Free Hotel & Airport Delivery',
           feat2Desc: 'Skip the walk. We deliver and pick up your scooter directly at your hotel, villa, or coordinate with your airport arrival.',
-          feat3Title: 'Clean, Serviced Honda Bikes',
-          feat3Desc: 'Regularly maintained scooters with clean helmets included, ready for smooth cruising from Kuta & Seminyak to Uluwatu or Ubud.',
+          feat3Title: 'Clean, Serviced Scooters',
+          feat3Desc: 'Honda & Yamaha units regularly serviced with clean helmets included, ready for Kuta, Seminyak, Canggu, Uluwatu, or Ubud.',
           feat4Title: 'Open 24 Hours & Long-Term Deals',
           feat4Desc: 'Available 24/7 with flexible daily pricing and special discounted rates for weekly or monthly rentals. Cash & QRIS accepted.',
-          fleetEyebrow: 'Popular Scooter Lineup',
-          fleetTitle: 'Choose the Right Bike for Your Trip.',
-          fleetDesc: 'Daily rent with special rates for long-term stays. Tap any model to check today’s availability and best price on WhatsApp.',
+          story1Tag: 'Real Handover Photo',
+          story1Title: 'Delivered Straight to Your Villa Gate',
+          story1Desc: 'No need to hunt for transport—we bring your scooters right to your stay in Legian, Kuta, Seminyak & beyond.',
+          story2Tag: 'Daily & Long-Term Ready',
+          story2Title: 'From Sunset Beaches to Ubud Hills',
+          story2Desc: 'Pick agile 110cc city bikes or roomy 155–160cc touring scooters to match your itinerary.',
+          fleetEyebrow: 'Our Scooter Lineup',
+          fleetTitle: 'Browse Our Bikes & Tap to Book.',
+          fleetDesc: 'Tap any photo to zoom in full screen, or message us directly on WhatsApp to check today’s availability and daily / monthly special rates.',
           fleetAskAll: 'Ask Daily & Monthly Rates',
-          badgeCity: 'City Agile',
+          filterAll: 'All Scooters',
+          filterMaxi: 'Maxi & Comfort',
+          filterStylish: 'Retro & Stylish',
+          filterAgile: 'Daily Agile',
+          badgeRealUnit: 'Real Unit · Bali DK',
           badgeStylish: 'Traveler Favorite',
+          badgeSporty: 'Sporty Retro',
+          badgeClassic: 'Classic Chic',
           badgeAllRound: 'All-Rounder',
-          badgeComfort: 'Max Comfort',
-          bike1Desc: 'Lightweight, nimble, and ultra fuel-efficient. Easy to park and navigate through Legian, Kuta, and Seminyak lanes.',
-          bike2Desc: 'Iconic Bali style with a comfortable low seat, smooth ride, and roomy under-seat storage for beach days and cafe hopping.',
-          bike3Desc: 'Confident power and stable handling for solo or two-up rides—ideal for day trips to Canggu, Uluwatu, or Ubud.',
-          bike4Desc: 'Plush wide seat, extra legroom, and generous under-seat trunk. Built for effortless long-distance Bali adventures.',
+          badgeCity: 'City Agile',
+          badgeStorage: 'Big Storage',
+          badgeValue: 'Budget Friendly',
+          colPearlWhite: 'Pearl White',
+          colMatteDuo: 'Black & Grey',
+          colBronze: 'Matte Bronze',
+          colNavy: 'Navy Blue',
+          colRedBlack: 'Red & Black',
+          colWhiteBrown: 'White & Brown',
+          colWhiteBlue: 'White & Blue',
+          colBlack: 'Matte Black',
+          colWhiteBlack: 'White & Black',
+          colTosca: 'Turquoise',
+          colRed: 'Crimson Red',
+          bikePcxDesc: 'Plush wide seat, extra legroom, and generous under-seat trunk. Effortless comfort for couples or long Bali road trips.',
+          bikeNmaxDesc: 'Bali’s favorite maxi scooter. Powerful 155cc engine, relaxed riding posture, and smooth stability to Uluwatu, Canggu, or Ubud.',
+          bikeLexiDesc: 'Maxi comfort with a flat, roomy floorboard—lighter than NMAX yet extra spacious for tall riders and day bags.',
+          bikeScoopy1Desc: 'Iconic retro-modern Bali scooter with low comfortable seat and spacious under-seat trunk for beach days & cafe hopping.',
+          bikeScoopy2Desc: 'Playful sporty styling paired with smooth PGM-FI fuel efficiency. Great balance of charm, agility, and comfort.',
+          bikeFinoDesc: 'Timeless European-inspired curves with a soft brown saddle and peppy 125cc engine—super light and effortless to ride.',
+          bikeVarioDesc: 'Confident power and stable handling for solo or two-up rides—ideal for day trips to Canggu, Uluwatu, or Ubud.',
+          bikeBeatDesc: 'Lightweight, nimble, and ultra fuel-efficient. Easy to park and weave smoothly through Legian, Kuta, and Seminyak lanes.',
+          bikeSpacyDesc: 'Famous for its extra-wide seat and huge helm-in trunk. A smart, budget-friendly pick for daily errands or monthly stays.',
+          bikeMio1Desc: 'Compact, feather-light, and easy to handle for solo travelers looking for an affordable, eye-catching Bali ride.',
+          bikeMio2Desc: 'Sleek all-black automatic with punchy low-end acceleration—ideal for navigating lively Bali streets with ease.',
+          bikeMio3Desc: 'Reliable, economical everyday scooter with great value on both daily and special monthly Bali rental rates.',
           tagHelmets: '2 Helmets',
-          tagEasyRide: 'Beginner Friendly',
-          tagSurf: 'Surf Rack Optional',
-          tagLongTerm: 'Long-Term Ready',
           tagTwoUp: 'Great for 2 Riders',
+          tagTouring: 'Touring Comfort',
+          tagFlatDeck: 'Spacious Deck',
+          tagSurf: 'Surf Rack Optional',
+          tagEasyRide: 'Beginner Friendly',
+          tagLongTerm: 'Long-Term Ready',
+          tagFuel: 'Fuel Saver',
           btnAskBike: 'Check Availability on WA',
           extra1Title: 'Airport Shuttle & Island Transfer',
           extra1Desc: 'Affordable airport transfers and shuttle rides to popular Bali destinations like Ubud, Amed, and Lovina.',
@@ -2456,9 +3571,20 @@
           step2Desc: 'We deliver a clean, inspected scooter with helmets straight to your stay—or welcome you at Jl. Sri Rejeki, Legian.',
           step3Title: 'Ride & Enjoy Bali',
           step3Desc: 'Explore the island at your own pace. Need to extend your rental or arrange end-of-stay pickup? Just send a quick WhatsApp.',
-          revEyebrow: 'Trusted by Travelers',
-          revTitle: 'What Riders Say on Google.',
+          revEyebrow: 'Real Photos & Verified Reviews',
+          revTitle: 'Real Units on Bali Roads, Trusted by Travelers.',
           revCount: '158 Google Reviews →',
+          proofTitle: 'Real Delivery & Fleet Snapshots',
+          proofHint: 'Tap any photo to inspect full size',
+          proofTag1: 'Villa Delivery',
+          proof1Title: 'Direct Villa Drop-Off',
+          proof1Desc: '3 scooters delivered on time',
+          proof2Title: 'PCX & Scoopy Handover',
+          proof2Desc: 'Clean units, ready to ride',
+          proof3Title: 'NMAX Duo + Helmets',
+          proof3Desc: 'Popular for couples & friends',
+          proof4Title: 'Well-Serviced Lexi 125',
+          proof4Desc: 'Inspected before every trip',
           top1: 'Helpful Owner (26)',
           top2: 'Fast Response (11)',
           top3: 'Long-Term Rental',
@@ -2485,6 +3611,8 @@
           ctaBtnMaps: 'View on Google Maps',
           footerGbp: 'Google Business Profile',
           fabLabel: 'Chat WhatsApp',
+          lbAskWa: 'Ask This Unit on WA',
+          statusShowing: 'Showing {n} scooters',
           waDefault: 'Halo Scooter Rental Nakula Legian! I would like to inquire about renting a scooter in Bali.',
           waRates: 'Halo Scooter Rental Nakula Legian! Can you share your latest daily and long-term scooter rental rates?'
         },
@@ -2492,16 +3620,18 @@
           navSub: 'Legian, Bali · Buka 24 Jam',
           navAbout: 'Tentang Kami',
           navFleet: 'Armada Motor',
-          navReviews: 'Ulasan',
+          navReviews: 'Foto Real & Ulasan',
           navLocation: 'Lokasi',
           navWa: 'WhatsApp',
           btnMapsShort: 'Google Maps',
           heroBadgeOpen: 'Buka 24 Jam · Legian, Bali',
           heroReviewCount: '(158 Ulasan Google)',
           heroTitle: 'Keliling Bali Lebih Bebas dengan <span class="highlight">Motor Bersih &amp; Terawat.</span>',
-          heroSubtitle: 'Rental motor keluarga terpercaya di kawasan Nakula, Legian. Tersedia sewa harian dan harga spesial mingguan/bulanan, unit Honda terawat, helm bersih, serta gratis antar-jemput ke hotel, vila, atau Bandara Bali.',
+          heroSubtitle: 'Rental motor keluarga terpercaya di kawasan Nakula, Legian. Tersedia sewa harian & harga spesial bulanan untuk motor Honda dan Yamaha, helm bersih, serta gratis antar-jemput ke hotel, vila, atau Bandara Bali.',
           heroBtnWa: 'Pesan via WhatsApp',
           heroBtnMaps: 'Buka di Google Maps',
+          stripTitle: '12+ Unit Motor Terawat Siap Pakai',
+          stripLink: 'Lihat foto armada & pengiriman real →',
           stat1: '158 Ulasan Asli',
           stat2: 'Buka Setiap Hari',
           stat3Val: 'Gratis',
@@ -2529,27 +3659,63 @@
           feat1Desc: 'Dikelola langsung oleh Ibu Gusti & keluarga. Komunikasi ramah dalam Bahasa Indonesia & Inggris, plus info lokal sekitar Bali.',
           feat2Title: 'Gratis Antar ke Hotel & Bandara',
           feat2Desc: 'Tidak perlu repot datang jauh. Kami antar dan jemput motor langsung ke hotel, vila, atau atur jadwal jemput bandara Anda.',
-          feat3Title: 'Motor Honda Bersih & Terawat',
-          feat3Desc: 'Semua unit diservis rutin dan dilengkapi helm bersih, nyaman dipakai keliling Kuta, Seminyak, Canggu, Uluwatu, hingga Ubud.',
+          feat3Title: 'Motor Honda & Yamaha Terawat',
+          feat3Desc: 'Semua unit diservis rutin lengkap dengan helm bersih, nyaman dipakai keliling Kuta, Seminyak, Canggu, Uluwatu, hingga Ubud.',
           feat4Title: 'Buka 24 Jam & Harga Jangka Panjang',
           feat4Desc: 'Siap melayani 24 jam setiap hari dengan tarif harian terjangkau serta harga khusus untuk sewa mingguan/bulanan. Terima tunai & QRIS.',
+          story1Tag: 'Foto Serah Terima Asli',
+          story1Title: 'Diantar Langsung ke Depan Vila Anda',
+          story1Desc: 'Tidak perlu repot cari ojek—kami antar motor bersih langsung ke penginapan di Legian, Kuta, Seminyak, dan sekitarnya.',
+          story2Tag: 'Siap Harian & Bulanan',
+          story2Title: 'Dari Pantai Sunset hingga Perbukitan Ubud',
+          story2Desc: 'Tersedia motor matic 110cc yang lincah hingga 155–160cc touring yang ekstra nyaman sesuai rencana liburan Anda.',
           fleetEyebrow: 'Pilihan Armada Motor',
-          fleetTitle: 'Pilih Motor yang Cocok untuk Liburan Anda.',
-          fleetDesc: 'Tersedia sewa harian dan tarif spesial jangka panjang. Klik unit pilihan Anda untuk cek ketersediaan dan harga terbaik via WhatsApp.',
+          fleetTitle: 'Lihat Unit Kami & Klik untuk Pesan.',
+          fleetDesc: 'Tap foto mana saja untuk memperbesar layar penuh, atau langsung chat WhatsApp untuk cek ketersediaan & harga spesial harian/bulanan.',
           fleetAskAll: 'Tanya Tarif Harian & Bulanan',
-          badgeCity: 'Lincah di Kota',
+          filterAll: 'Semua Motor',
+          filterMaxi: 'Maxi & Nyaman',
+          filterStylish: 'Retro & Stylish',
+          filterAgile: 'Harian Lincah',
+          badgeRealUnit: 'Unit Asli · Plat DK',
           badgeStylish: 'Favorit Wisatawan',
+          badgeSporty: 'Retro Sporty',
+          badgeClassic: 'Klasik Elegan',
           badgeAllRound: 'Serba Bisa',
-          badgeComfort: 'Super Nyaman',
-          bike1Desc: 'Ringan, lincah, dan sangat irit bensin. Mudah diparkir dan pas untuk jalanan Legian, Kuta, maupun Seminyak.',
-          bike2Desc: 'Desain stylish khas Bali dengan jok rendah yang nyaman serta bagasi luas untuk keperluan pantai dan jalan-jalan.',
-          bike3Desc: 'Tenaga mantap dan stabil untuk sendiri atau berdua—cocok untuk perjalanan ke Canggu, Uluwatu, atau Ubud.',
-          bike4Desc: 'Jok lebar empuk, ruang kaki lega, dan bagasi ekstra besar. Nyaman maksimal untuk perjalanan jarak jauh keliling Bali.',
+          badgeCity: 'Lincah di Kota',
+          badgeStorage: 'Bagasi Luas',
+          badgeValue: 'Hemat & Praktis',
+          colPearlWhite: 'Putih Mutiara',
+          colMatteDuo: 'Hitam & Abu',
+          colBronze: 'Matte Bronze',
+          colNavy: 'Biru Navy',
+          colRedBlack: 'Merah & Hitam',
+          colWhiteBrown: 'Putih & Cokelat',
+          colWhiteBlue: 'Putih & Biru',
+          colBlack: 'Hitam Matte',
+          colWhiteBlack: 'Putih & Hitam',
+          colTosca: 'Biru Tosca',
+          colRed: 'Merah Sporty',
+          bikePcxDesc: 'Jok lebar empuk, ruang kaki lega, dan bagasi ekstra besar. Nyaman maksimal untuk berdua atau perjalanan jauh keliling Bali.',
+          bikeNmaxDesc: 'Motor maxi paling favorit di Bali. Mesin 155cc bertenaga, posisi duduk santai, dan stabil ke Uluwatu, Canggu, atau Ubud.',
+          bikeLexiDesc: 'Kenyamanan kelas maxi dengan dek kaki datar luas—lebih ringan dari NMAX tapi tetap lega untuk kaki dan tas bawaan.',
+          bikeScoopy1Desc: 'Desain retro-modern ikonik Bali dengan jok rendah nyaman serta bagasi luas untuk ke pantai maupun jalan-jalan.',
+          bikeScoopy2Desc: 'Tampilan sporty yang keren dipadukan efisiensi mesin PGM-FI. Pas antara gaya, kelincahan, dan kenyamanan.',
+          bikeFinoDesc: 'Gaya klasik elegan dengan jok cokelat empuk dan mesin 125cc halus—sangat ringan dan gampang dikendarai.',
+          bikeVarioDesc: 'Tenaga mantap dan stabil untuk sendiri atau berdua—cocok untuk perjalanan ke Canggu, Uluwatu, atau Ubud.',
+          bikeBeatDesc: 'Ringan, lincah, dan sangat irit bensin. Mudah diparkir dan pas untuk jalanan Legian, Kuta, maupun Seminyak.',
+          bikeSpacyDesc: 'Terkenal dengan jok lebar dan bagasi helm super besar. Pilihan cerdas dan hemat untuk harian maupun sewa bulanan.',
+          bikeMio1Desc: 'Ringkas, super ringan, dan mudah dikendalikan—pilihan ekonomis dengan warna segar untuk solo traveler di Bali.',
+          bikeMio2Desc: 'Matic hitam matte dengan tarikan responsif—nyaman dan gesit menembus jalanan ramai sekitar Kuta dan Legian.',
+          bikeMio3Desc: 'Motor harian handal dan irit dengan harga sewa harian maupun paket bulanan yang sangat bersahabat.',
           tagHelmets: '2 Helm',
-          tagEasyRide: 'Mudah Dikendarai',
-          tagSurf: 'Bisa Pasang Rak Surf',
-          tagLongTerm: 'Cocok Jangka Panjang',
           tagTwoUp: 'Nyaman Berdua',
+          tagTouring: 'Nyaman Touring',
+          tagFlatDeck: 'Dek Kaki Lega',
+          tagSurf: 'Bisa Pasang Rak Surf',
+          tagEasyRide: 'Mudah Dikendarai',
+          tagLongTerm: 'Cocok Jangka Panjang',
+          tagFuel: 'Super Irit',
           btnAskBike: 'Cek Ketersediaan via WA',
           extra1Title: 'Antar-Jemput Bandara & Shuttle',
           extra1Desc: 'Tersedia layanan antar-jemput bandara terjangkau serta shuttle ke tujuan populer seperti Ubud, Amed, dan Lovina.',
@@ -2565,9 +3731,20 @@
           step2Desc: 'Motor bersih lengkap dengan helm kami antarkan ke penginapan Anda, atau ambil langsung di Jl. Sri Rejeki, Legian.',
           step3Title: 'Nikmati Liburan di Bali',
           step3Desc: 'Jelajahi Bali sesuka hati. Ingin perpanjang masa sewa atau atur jemput motor saat selesai? Tinggal chat WhatsApp saja.',
-          revEyebrow: 'Dipercaya Wisatawan',
-          revTitle: 'Kata Pelanggan Kami di Google.',
+          revEyebrow: 'Foto Real & Ulasan Terverifikasi',
+          revTitle: 'Unit Asli di Jalanan Bali, Dipercaya Wisatawan.',
           revCount: '158 Ulasan Google →',
+          proofTitle: 'Dokumentasi Pengiriman & Unit Asli',
+          proofHint: 'Tap foto untuk melihat ukuran penuh',
+          proofTag1: 'Antar Vila',
+          proof1Title: 'Antar Langsung ke Vila',
+          proof1Desc: '3 unit tiba tepat waktu',
+          proof2Title: 'Serah Terima PCX & Scoopy',
+          proof2Desc: 'Unit bersih siap jalan',
+          proof3Title: 'Duo NMAX + Helm',
+          proof3Desc: 'Favorit pasangan & teman',
+          proof4Title: 'Lexi 125 Terawat',
+          proof4Desc: 'Dicek sebelum berangkat',
           top1: 'Pemilik Ramah (26)',
           top2: 'Respon Cepat (11)',
           top3: 'Sewa Jangka Panjang',
@@ -2594,16 +3771,26 @@
           ctaBtnMaps: 'Lihat di Google Maps',
           footerGbp: 'Profil Google Bisnis',
           fabLabel: 'Chat WhatsApp',
+          lbAskWa: 'Tanya Unit Ini via WA',
+          statusShowing: 'Menampilkan {n} motor',
           waDefault: 'Halo Scooter Rental Nakula Legian! Saya ingin tanya sewa motor di Bali.',
           waRates: 'Halo Scooter Rental Nakula Legian! Boleh minta info daftar harga sewa motor harian dan bulanan?'
         }
       };
 
       let currentLang = 'en';
-      let selectedBike = 'Honda Beat';
+      let selectedBike = 'Honda Scoopy';
+      let currentFilter = 'all';
 
       function buildWaUrl(message) {
         return 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(message);
+      }
+
+      function updateFleetStatus() {
+        const visibleCount = document.querySelectorAll('.fleet-card:not(.hidden)').length;
+        const tpl = translations[currentLang].statusShowing;
+        const statusEl = document.getElementById('fleet-status');
+        if (statusEl) statusEl.textContent = tpl.replace('{n}', String(visibleCount));
       }
 
       function applyLanguage(lang) {
@@ -2626,7 +3813,6 @@
           if (dict[key] !== undefined) el.setAttribute('placeholder', dict[key]);
         });
 
-        // Update general WhatsApp links for language
         const defaultUrl = buildWaUrl(dict.waDefault);
         ['nav-wa-link', 'drawer-wa-link', 'hero-wa-link', 'contact-wa-link', 'cta-wa-link', 'fab-wa-link'].forEach(function (id) {
           const el = document.getElementById(id);
@@ -2644,19 +3830,39 @@
           btn.href = buildWaUrl(msg);
         });
 
-        // Toggle active buttons
         const btnEn = document.getElementById('btn-lang-en');
         const btnId = document.getElementById('btn-lang-id');
         btnEn.classList.toggle('active', lang === 'en');
         btnEn.setAttribute('aria-pressed', String(lang === 'en'));
         btnId.classList.toggle('active', lang === 'id');
         btnId.setAttribute('aria-pressed', String(lang === 'id'));
+
+        updateFleetStatus();
+        if (lightbox.classList.contains('open')) renderLightboxItem(lbIndex);
       }
 
       document.getElementById('btn-lang-en').addEventListener('click', function () { applyLanguage('en'); });
       document.getElementById('btn-lang-id').addEventListener('click', function () { applyLanguage('id'); });
 
-      // Scooter chip selection
+      // Fleet category filtering
+      document.querySelectorAll('.filter-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          currentFilter = btn.getAttribute('data-filter');
+          document.querySelectorAll('.filter-btn').forEach(function (b) {
+            const isActive = b === btn;
+            b.classList.toggle('active', isActive);
+            b.setAttribute('aria-pressed', String(isActive));
+          });
+          document.querySelectorAll('.fleet-card').forEach(function (card) {
+            const cat = card.getAttribute('data-category');
+            const show = currentFilter === 'all' || cat === currentFilter;
+            card.classList.toggle('hidden', !show);
+          });
+          updateFleetStatus();
+        });
+      });
+
+      // Scooter chip selection in Hero Quick Booking
       document.querySelectorAll('.chip-option').forEach(function (chip) {
         chip.addEventListener('click', function () {
           document.querySelectorAll('.chip-option').forEach(function (c) {
@@ -2749,6 +3955,99 @@
           setTimeout(function () { feedback.textContent = ''; }, 3000);
         }
       });
+
+      // Accessible Photo Lightbox
+      const lightbox = document.getElementById('photo-lightbox');
+      const lbImg = document.getElementById('lb-img');
+      const lbTitle = document.getElementById('lb-title');
+      const lbCaption = document.getElementById('lb-caption');
+      const lbCounter = document.getElementById('lb-counter');
+      const lbWaBtn = document.getElementById('lb-wa-btn');
+      const lbClose = document.getElementById('lb-close');
+      const lbPrev = document.getElementById('lb-prev');
+      const lbNext = document.getElementById('lb-next');
+
+      const galleryTriggers = Array.from(document.querySelectorAll('.lightbox-trigger'));
+      let lbIndex = 0;
+      let lastTriggerEl = null;
+
+      function getActiveTriggers() {
+        return galleryTriggers.filter(function (el) {
+          const card = el.closest('.fleet-card');
+          return !card || !card.classList.contains('hidden');
+        });
+      }
+
+      function renderLightboxItem(index) {
+        const items = getActiveTriggers();
+        if (!items.length) return;
+        lbIndex = ((index % items.length) + items.length) % items.length;
+        const item = items[lbIndex];
+        const src = item.getAttribute('data-src');
+        const title = item.getAttribute(currentLang === 'id' ? 'data-title-id' : 'data-title-en') || '';
+        const cap = item.getAttribute(currentLang === 'id' ? 'data-cap-id' : 'data-cap-en') || '';
+        const unit = item.getAttribute('data-wa-unit') || 'Scooter';
+
+        lbImg.src = src;
+        lbImg.alt = title;
+        lbTitle.textContent = title;
+        lbCaption.textContent = cap;
+        lbCounter.textContent = (lbIndex + 1) + ' / ' + items.length;
+
+        const msg = currentLang === 'id'
+          ? 'Halo Scooter Rental Nakula Legian! Saya tertarik sewa unit ' + unit + ' yang ada di website. Apakah tersedia?'
+          : 'Halo Scooter Rental Nakula Legian! I saw ' + unit + ' on your website. Is it available to rent?';
+        lbWaBtn.href = buildWaUrl(msg);
+      }
+
+      function openLightbox(triggerEl) {
+        const items = getActiveTriggers();
+        const idx = items.indexOf(triggerEl);
+        lastTriggerEl = triggerEl;
+        renderLightboxItem(idx >= 0 ? idx : 0);
+        lightbox.classList.add('open');
+        lightbox.setAttribute('aria-hidden', 'false');
+        document.body.classList.add('modal-open');
+        lbClose.focus();
+      }
+
+      function closeLightbox() {
+        lightbox.classList.remove('open');
+        lightbox.setAttribute('aria-hidden', 'true');
+        document.body.classList.remove('modal-open');
+        if (lastTriggerEl && typeof lastTriggerEl.focus === 'function') {
+          lastTriggerEl.focus();
+        }
+      }
+
+      galleryTriggers.forEach(function (trigger) {
+        trigger.addEventListener('click', function () {
+          openLightbox(trigger);
+        });
+      });
+
+      lbClose.addEventListener('click', closeLightbox);
+      lbPrev.addEventListener('click', function () { renderLightboxItem(lbIndex - 1); });
+      lbNext.addEventListener('click', function () { renderLightboxItem(lbIndex + 1); });
+
+      lightbox.addEventListener('click', function (e) {
+        if (e.target === lightbox) closeLightbox();
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (!lightbox.classList.contains('open')) return;
+        if (e.key === 'Escape') {
+          e.preventDefault();
+          closeLightbox();
+        } else if (e.key === 'ArrowLeft') {
+          e.preventDefault();
+          renderLightboxItem(lbIndex - 1);
+        } else if (e.key === 'ArrowRight') {
+          e.preventDefault();
+          renderLightboxItem(lbIndex + 1);
+        }
+      });
+
       // Floating WhatsApp FAB visibility (appears after scrolling past hero)
       const waFab = document.getElementById('fab-wa-link');
       function updateFabVisibility() {
